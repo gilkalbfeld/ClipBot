@@ -999,7 +999,7 @@ def tt_client():
 
 
 def tiktok_section():
-    """Connect TikTok (Login Kit)."""
+    """TikTok account row: finishes the login when coming back, else shows status / connect button."""
     code, state = st.query_params.get("code"), st.query_params.get("state")
     if code and ttapi.is_tiktok_state(state):
         try:
@@ -1011,16 +1011,18 @@ def tiktok_section():
         st.query_params.clear()
         return
     if not (TT_KEY and TT_SECRET):
-        st.caption("TikTok: add TT_CLIENT_KEY and TT_CLIENT_SECRET to Streamlit Secrets to connect.")
+        st.markdown("🎵 **TikTok** — ⚠️ keys not found. Check Streamlit Secrets has `TT_CLIENT_KEY` and "
+                    "`TT_CLIENT_SECRET` (exact spelling), then reboot the app.")
         return
     if not TT_REFRESH:
-        st.link_button("🎵 Connect TikTok", ttapi.auth_url(ytapi.clean(TT_KEY), TT_REDIRECT), type="primary")
+        st.link_button("🎵  Connect TikTok", ttapi.auth_url(ytapi.clean(TT_KEY), TT_REDIRECT), type="primary",
+                       use_container_width=True)
         return
     try:
         u = tt_client().user()
-        st.caption(f"🎵 TikTok connected: **{u.get('display_name', 'ViceClips')}**")
+        st.markdown(f"🎵 **TikTok** — ✅ {html.escape(u.get('display_name', 'connected'))}")
     except Exception as e:
-        st.warning(f"TikTok connection problem: {str(e)[:200]}")
+        st.markdown(f"🎵 **TikTok** — ⚠️ {html.escape(str(e)[:150])}")
 
 
 @st.cache_data(ttl=900, show_spinner="Loading YouTube stats…")
@@ -1029,7 +1031,7 @@ def yt_snapshot():
 
 
 def youtube_section():
-    """Connect YouTube, or show real channel stats."""
+    """YouTube account row: finishes the login when coming back, else returns the stats snapshot."""
     code = st.query_params.get("code")
     if code and YT_ID and not ttapi.is_tiktok_state(st.query_params.get("state")):
         try:
@@ -1042,63 +1044,82 @@ def youtube_section():
         st.query_params.clear()
         return None
     if not (YT_ID and YT_SECRET and YT_REDIRECT):
-        st.markdown('<div class="banner">Connect your YouTube channel to see real views, comments and your '
-                    'best videos here. (Needs YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REDIRECT_URI in Secrets.)</div>',
-                    unsafe_allow_html=True)
+        st.markdown("▶️ **YouTube** — ⚠️ add YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REDIRECT_URI to Secrets.")
         return None
     if not YT_REFRESH:
-        st.link_button("🔗 Connect YouTube", ytapi.auth_url(YT_ID, YT_REDIRECT), type="primary")
-        st.caption("If Google says the app isn't verified: tap Advanced → Go to ClipBot. It's your own app.")
+        st.link_button("▶️  Connect YouTube", ytapi.auth_url(YT_ID, YT_REDIRECT), type="primary",
+                       use_container_width=True)
         return None
     try:
         snap = yt_snapshot()
     except Exception as e:
-        st.error(f"Couldn't load YouTube stats: {str(e)[:200]}")
+        st.markdown(f"▶️ **YouTube** — ⚠️ {html.escape(str(e)[:150])}")
         return None
-    ch, vids = snap["channel"], snap["videos"]
-    tiles([("Subscribers", f"{ch['subscribers']:,}"), ("Total views", f"{ch['views']:,}"),
-           ("Comments", f"{sum(v['comments'] for v in vids):,}"), ("Videos", ch["videos"])])
-    if vids:
-        best = max(vids, key=lambda v: v["views"])
-        st.write("")
-        with st.container(border=True):
-            st.markdown(f"**🏆 Best video:** [{html.escape(best['title'])}]({best['url']}) — "
-                        f"{best['views']:,} views · {best['likes']:,} likes · {best['comments']:,} comments")
-        if snap.get("daily"):
-            df = pd.DataFrame(snap["daily"])
-            with st.container(border=True):
-                st.subheader("Views per day")
-                st.bar_chart(df.set_index("day")["views"], color=PINK)
-        with st.container(border=True):
-            st.subheader("All videos")
-            df = pd.DataFrame([{"Title": v["title"], "Views": v["views"], "Likes": v["likes"],
-                                "Comments": v["comments"],
-                                "Avg % watched": round(v.get("averageViewPercentage", 0) or 0),
-                                "Subs gained": v.get("subscribersGained", 0), "Posted": v["published"][:10]}
-                               for v in sorted(vids, key=lambda v: -v["views"])])
-            st.dataframe(df, use_container_width=True, hide_index=True)
+    st.markdown("▶️ **YouTube** — ✅ ViceClips")
     return snap
 
 
 def page_analytics():
     clips, posted, fb = load_clips(), load_posted(), load_feedback()
     st.title("Analytics")
-    tiktok_section()
-    youtube_section()
+    col_yt, col_tt = st.columns(2)
+    with col_yt:
+        snap = youtube_section()
+    with col_tt:
+        tiktok_section()
+    st.write("")
+
+    # --- the main view: numbers + views chart ---
+    vids = []
+    if snap:
+        ch, vids = snap["channel"], snap["videos"]
+        tiles([("Subscribers", f"{ch['subscribers']:,}"), ("Total views", f"{ch['views']:,}"),
+               ("Comments", f"{sum(v['comments'] for v in vids):,}"), ("Videos", ch["videos"])])
+        st.write("")
+        if snap.get("daily"):
+            df = pd.DataFrame(snap["daily"])
+            with st.container(border=True):
+                st.subheader("Views per day")
+                st.bar_chart(df.set_index("day")["views"], color=PINK, height=280)
+
+    # --- tap for more ---
     report, _ = gh.read_json("reports/latest.json")
     if report.get("text"):
-        with st.container(border=True):
-            st.subheader(f"📰 Daily report — {report.get('date', '')}")
+        with st.expander(f"📰  Daily report — {report.get('date', '')}"):
             st.markdown(report["text"])
-    st.subheader("ClipBot")
+    if vids:
+        best = max(vids, key=lambda v: v["views"])
+        with st.expander(f"🏆  Best video — {best['views']:,} views"):
+            st.markdown(f"**[{html.escape(best['title'])}]({best['url']})**")
+            st.caption(f"{best['views']:,} views · {best['likes']:,} likes · {best['comments']:,} comments · "
+                       f"{round(best.get('averageViewPercentage', 0) or 0)}% watched")
+        with st.expander(f"📋  All videos ({len(vids)})"):
+            df = pd.DataFrame([{"Title": v["title"], "Views": v["views"], "Likes": v["likes"],
+                                "Comments": v["comments"],
+                                "Avg % watched": round(v.get("averageViewPercentage", 0) or 0),
+                                "Subs gained": v.get("subscribersGained", 0), "Posted": v["published"][:10]}
+                               for v in sorted(vids, key=lambda v: -v["views"])])
+            st.dataframe(df, use_container_width=True, hide_index=True)
     ups = sum(1 for v in fb.values() if v.get("rating", 0) > 0)
-    tiles([("Total clips", len(clips)), ("Posted", len(posted)),
-           ("Live clips", sum(c["source"] == "Live" for c in clips)),
-           ("👍 rate", f"{round(100 * ups / len(fb))}%" if fb else "—")])
-    st.write("")
+    with st.expander(f"🤖  ClipBot — {len(clips)} clips made, {len(posted)} posted"):
+        tiles([("Total clips", len(clips)), ("Posted", len(posted)),
+               ("Live clips", sum(c["source"] == "Live" for c in clips)),
+               ("👍 rate", f"{round(100 * ups / len(fb))}%" if fb else "—")])
+        by = Counter(nice(c["streamer"]) for c in clips)
+        if by:
+            st.write("")
+            st.markdown("**Clips by streamer**")
+            df = pd.DataFrame(by.most_common(), columns=["Streamer", "Clips"])
+            chart = alt.Chart(df).mark_bar(cornerRadiusTopLeft=8, cornerRadiusTopRight=8, size=36).encode(
+                x=alt.X("Streamer", sort="-y", axis=alt.Axis(labelAngle=0, title=None)),
+                y=alt.Y("Clips", axis=alt.Axis(title=None, tickMinStep=1)),
+                color=alt.value(alt.Gradient(gradient="linear", x1=1, x2=1, y1=1, y2=0,
+                                             stops=[alt.GradientStop(color=PURPLE, offset=0),
+                                                    alt.GradientStop(color=PINK, offset=1)])),
+            ).properties(height=260).configure_view(strokeWidth=0).configure(background="transparent")
+            st.altair_chart(chart, use_container_width=True)
     learned, _ = gh.read_json("learned.json")
-    with st.container(border=True):
-        st.subheader("🧠 What ClipBot learned")
+    with st.expander("🧠  What ClipBot learned"):
         if learned:
             for n in learned.get("notes", []):
                 st.write("• " + n)
@@ -1109,20 +1130,6 @@ def page_analytics():
             st.caption(f"Based on {learned.get('ratings', 0)} ratings · updated {ago(learned['updated'])}")
         else:
             st.write("Learning kicks in on the next bot run. Keep rating clips 👍/👎.")
-    st.write("")
-    by = Counter(nice(c["streamer"]) for c in clips)
-    if by:
-        with st.container(border=True):
-            st.subheader("Clips by streamer")
-            df = pd.DataFrame(by.most_common(), columns=["Streamer", "Clips"])
-            chart = alt.Chart(df).mark_bar(cornerRadiusTopLeft=8, cornerRadiusTopRight=8, size=48).encode(
-                x=alt.X("Streamer", sort="-y", axis=alt.Axis(labelAngle=0, title=None)),
-                y=alt.Y("Clips", axis=alt.Axis(title=None, tickMinStep=1)),
-                color=alt.value(alt.Gradient(gradient="linear", x1=1, x2=1, y1=1, y2=0,
-                                             stops=[alt.GradientStop(color=PURPLE, offset=0),
-                                                    alt.GradientStop(color=PINK, offset=1)])),
-            ).properties(height=320).configure_view(strokeWidth=0).configure(background="transparent")
-            st.altair_chart(chart, use_container_width=True)
 
 
 def page_money():
