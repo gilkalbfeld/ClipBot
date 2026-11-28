@@ -274,7 +274,7 @@ def tiktok_post_block(c, title, desc):
     interaction toggles, branded-content disclosure, music consent)."""
     st.markdown("**🎵 Post to TikTok**")
     try:
-        tt = tt_client()
+        tt = get_tt()
         info = tt.creator_info()
     except Exception as e:
         st.warning(f"TikTok isn't ready: {str(e)[:200]}")
@@ -335,7 +335,7 @@ def tiktok_post_block(c, title, desc):
 
 @st.dialog("Post")
 def post_dialog(c, title, desc):
-    if TT_REFRESH:
+    if TT_REFRESH or st.session_state.get("tt_access"):
         tiktok_post_block(c, title, desc)
         st.divider()
     if YT_REFRESH:
@@ -998,30 +998,45 @@ def tt_client():
     return ttapi.TikTok(tok["access_token"])
 
 
-def tiktok_section():
-    """TikTok account row: finishes the login when coming back, else shows status / connect button."""
+def get_tt():
+    """TikTok client: uses a login done in this session if there is one, else the saved token."""
+    if st.session_state.get("tt_access"):
+        return ttapi.TikTok(st.session_state.tt_access)
+    return tt_client()
+
+
+def finish_tt_login():
+    """When TikTok sends us back after login: swap the code for tokens."""
     code, state = st.query_params.get("code"), st.query_params.get("state")
-    if code and ttapi.is_tiktok_state(state):
-        try:
-            tok = ttapi.exchange_code(ytapi.clean(TT_KEY), ytapi.clean(TT_SECRET), TT_REDIRECT, code)
+    if not (code and ttapi.is_tiktok_state(state)):
+        return
+    try:
+        tok = ttapi.exchange_code(ytapi.clean(TT_KEY), ytapi.clean(TT_SECRET), TT_REDIRECT, code)
+        st.session_state.tt_access = tok["access_token"]
+        if TT_REFRESH:
+            st.success("✅ TikTok connected!")
+        else:
             st.success("TikTok connected! Last step: copy this line and add it to Streamlit Secrets.")
             st.code(f'TT_REFRESH_TOKEN = "{tok.get("refresh_token", "")}"', language=None)
-        except Exception as e:
-            st.error(f"Couldn't connect TikTok: {str(e)[:200]}")
-        st.query_params.clear()
-        return
+    except Exception as e:
+        st.error(f"Couldn't connect TikTok: {str(e)[:200]}")
+    st.query_params.clear()
+
+
+def tiktok_section():
+    """TikTok account row on Analytics."""
+    finish_tt_login()
     if not (TT_KEY and TT_SECRET):
         st.markdown("🎵 **TikTok** — ⚠️ keys not found. Check Streamlit Secrets has `TT_CLIENT_KEY` and "
                     "`TT_CLIENT_SECRET` (exact spelling), then reboot the app.")
         return
-    if not TT_REFRESH:
+    if not (TT_REFRESH or st.session_state.get("tt_access")):
         st.link_button("🎵  Connect TikTok", ttapi.auth_url(ytapi.clean(TT_KEY), TT_REDIRECT), type="primary",
                        use_container_width=True)
         return
     try:
-        u = tt_client().user()
+        u = get_tt().user()
         st.markdown(f"🎵 **TikTok** — ✅ {html.escape(u.get('display_name', 'connected'))}")
-        st.link_button("Reconnect TikTok", ttapi.auth_url(ytapi.clean(TT_KEY), TT_REDIRECT))
     except Exception as e:
         st.markdown(f"🎵 **TikTok** — ⚠️ {html.escape(str(e)[:150])}")
 
@@ -1139,19 +1154,87 @@ def page_money():
                 'Shorts need 1,000 subscribers + 10M Shorts views in 90 days.</div>', unsafe_allow_html=True)
 
 
+def page_tiktok():
+    st.title("TikTok")
+    # 1) account (Login Kit + user.info.basic)
+    with st.container(border=True):
+        st.subheader("1 · Your TikTok account")
+        finish_tt_login()
+        connected = bool(TT_REFRESH or st.session_state.get("tt_access"))
+        if not (TT_KEY and TT_SECRET):
+            st.warning("Add TT_CLIENT_KEY and TT_CLIENT_SECRET to Streamlit Secrets first.")
+            return
+        if connected:
+            try:
+                u = get_tt().user()
+                a, b = st.columns([1, 6], vertical_alignment="center")
+                if u.get("avatar_url"):
+                    a.image(u["avatar_url"], width=64)
+                b.markdown(f"**{html.escape(u.get('display_name', ''))}** — ✅ connected")
+            except Exception as e:
+                st.warning(f"Connection problem: {str(e)[:200]}")
+        label = "🔄  Reconnect TikTok" if connected else "🎵  Connect TikTok"
+        st.link_button(label, ttapi.auth_url(ytapi.clean(TT_KEY), TT_REDIRECT), type="primary",
+                       use_container_width=True)
+        if not connected:
+            return
+
+    # 2) pick a clip
+    clips, posted, review = load_clips(), load_posted(), load_review()
+    approved = [c for c in clips if review.get(c["id"], {}).get("status") == "approved" and c["id"] not in posted]
+    rest = [c for c in clips if c not in approved and review.get(c["id"], {}).get("status") != "library"][:30]
+    choices = approved + rest
+    if not choices:
+        st.info("No clips yet.")
+        return
+    with st.container(border=True):
+        st.subheader("2 · Pick a clip")
+        names = {c["id"]: f"#{c.get('num', '')} {title_desc(c)[0]}" + ("  ✅ approved" if c in approved else "")
+                 for c in choices}
+        cid = st.selectbox("Clip", list(names), format_func=lambda i: names[i], label_visibility="collapsed")
+        c = next(x for x in choices if x["id"] == cid)
+        title, desc = title_desc(c)
+        _, mid, _ = st.columns([1, 2, 1])
+        mid.video(video_bytes(c["video_asset"]), format="video/mp4")
+
+    # 3) post it (video.publish) or send to drafts (video.upload)
+    with st.container(border=True):
+        st.subheader("3 · Post it")
+        post_tab, draft_tab = st.tabs(["🎵 Post to my profile", "📥 Send to TikTok drafts"])
+        with post_tab:
+            tiktok_post_block(c, title, desc)
+        with draft_tab:
+            st.write("Sends the clip to your TikTok inbox. Open the TikTok app, tap the notification, "
+                     "and finish editing and posting it there.")
+            if st.button("📥  Send to TikTok drafts", type="primary", use_container_width=True, key="ttdraft" + cid):
+                with st.spinner("Sending to your TikTok inbox…"):
+                    try:
+                        tt = get_tt()
+                        s_ = tt.status(tt.draft(video_bytes(c["video_asset"])))
+                    except Exception as e:
+                        st.error(f"Couldn't send: {str(e)[:300]}")
+                        s_ = None
+                if s_ is not None:
+                    if s_.get("status") == "FAILED":
+                        st.error(f"TikTok said it failed: {s_.get('fail_reason', 'unknown')}")
+                    else:
+                        st.success("✅ Sent! Open the TikTok app and check your inbox notifications to finish posting.")
+
+
 PAGES = {
     "New Clips": ("🆕", page_new),
     "Ready to Post": ("🎬", page_ready),
     "Editor": ("✂️", page_editor),
     "Library": ("📚", page_library),
     "Make Clips": ("⚡", page_run),
+    "TikTok": ("🎵", page_tiktok),
     "Analytics": ("📈", page_analytics),
     "Money": ("💰", page_money),
 }
 if "page" not in st.session_state:
     st.session_state.page = "New Clips"
-if st.query_params.get("code"):   # coming back from the YouTube login
-    st.session_state.page = "Analytics"
+if st.query_params.get("code"):   # coming back from a login
+    st.session_state.page = "TikTok" if ttapi.is_tiktok_state(st.query_params.get("state")) else "Analytics"
 _reel = st.query_params.get("reel")
 if _reel and st.session_state.get("reel_done") != _reel:   # shared from the iPhone Shortcut
     st.session_state.reel_done = _reel

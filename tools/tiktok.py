@@ -11,7 +11,7 @@ import requests
 
 AUTH = "https://www.tiktok.com/v2/auth/authorize/"
 API = "https://open.tiktokapis.com/v2"
-SCOPES = "user.info.basic,video.publish"
+SCOPES = "user.info.basic,video.upload,video.publish"
 STATE = "tiktok"
 
 
