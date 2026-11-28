@@ -379,5 +379,12 @@
     "message": "Posted “alekslevo trusted his chat about plane controls ✈️” → https://youtube.com/shorts/-xAzxgndM4Y",
     "finished_at": "2026-11-28T21:42:25+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46192876242"
+  },
+  "autopost_46201493613": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Where is Donnie hiding from CaseOh? 🕵️‍♂️” → https://youtube.com/shorts/txFXJFU3XLI",
+    "finished_at": "2026-11-28T23:26:00+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46201493613"
   }
 }
