@@ -20,12 +20,14 @@ from tools import youtube as ytapi  # noqa: E402
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import brain  # noqa: E402
 from tools import youtube as ytapi  # noqa: E402
+from tools import tiktok as ttapi  # noqa: E402
 import data  # noqa: E402
 
 importlib.reload(data)
 importlib.reload(brain)
 importlib.reload(ytapi)
 importlib.reload(brain)
+importlib.reload(ttapi)
 importlib.reload(ytapi)  # pick up changes to data.py on every update, no reboot needed
 GitHub, split_post = data.GitHub, data.split_post
 
@@ -267,8 +269,75 @@ def share_button(title, fname):
     </script>""", height=78)
 
 
-@st.dialog("Post to YouTube")
+def tiktok_post_block(c, title, desc):
+    """Post to TikTok, following TikTok's required posting screen (creator name, privacy picked by you,
+    interaction toggles, branded-content disclosure, music consent)."""
+    st.markdown("**🎵 Post to TikTok**")
+    try:
+        tt = tt_client()
+        info = tt.creator_info()
+    except Exception as e:
+        st.warning(f"TikTok isn't ready: {str(e)[:200]}")
+        return
+    st.caption(f"Posting to **@{info.get('creator_username') or info.get('creator_nickname', '')}** "
+               f"({info.get('creator_nickname', '')})")
+    if info.get("max_video_post_duration_sec") is not None:
+        st.caption(f"Max length for this account: {info['max_video_post_duration_sec']} seconds")
+    tags = " ".join(w for w in desc.split() if w.startswith("#"))
+    k = "tt" + c["id"]
+    cap = st.text_area("Caption", value=f"{title} {tags}".strip(), max_chars=2200, key=k + "cap")
+    labels = {"PUBLIC_TO_EVERYONE": "Everyone", "MUTUAL_FOLLOW_FRIENDS": "Friends",
+              "FOLLOWER_OF_CREATOR": "Followers", "SELF_ONLY": "Only me"}
+    opts = info.get("privacy_level_options") or ["SELF_ONLY"]
+    privacy = st.selectbox("Who can see this video", opts, index=None, placeholder="Choose…",
+                           format_func=lambda o: labels.get(o, o), key=k + "priv")
+    st.markdown("Allow users to:")
+    col1, col2, col3 = st.columns(3)
+    allow_comment = col1.checkbox("Comment", key=k + "com", disabled=bool(info.get("comment_disabled")))
+    allow_duet = col2.checkbox("Duet", key=k + "duet", disabled=bool(info.get("duet_disabled")))
+    allow_stitch = col3.checkbox("Stitch", key=k + "stitch", disabled=bool(info.get("stitch_disabled")))
+    disclose = st.toggle("Disclose video content (promoting a brand, product or service)", key=k + "disc")
+    your_brand = branded = False
+    if disclose:
+        your_brand = st.checkbox("Your brand — you're promoting yourself or your own business", key=k + "yb")
+        branded = st.checkbox("Branded content — you're promoting another brand or a third party", key=k + "bc")
+        if branded and privacy == "SELF_ONLY":
+            st.warning("Branded content can't be private. Pick another audience.")
+        if your_brand or branded:
+            st.caption("Your video will be labeled \"Paid partnership\"" if branded
+                       else "Your video will be labeled \"Promotional content\"")
+        else:
+            st.caption("Pick at least one option to disclose.")
+    if branded:
+        st.caption("By posting, you agree to TikTok's [Branded Content Policy](https://www.tiktok.com/legal/page/global/bc-policy/en) "
+                   "and [Music Usage Confirmation](https://www.tiktok.com/legal/page/global/music-usage-confirmation/en).")
+    else:
+        st.caption("By posting, you agree to TikTok's "
+                   "[Music Usage Confirmation](https://www.tiktok.com/legal/page/global/music-usage-confirmation/en).")
+    ready = privacy and not (disclose and not (your_brand or branded)) and not (branded and privacy == "SELF_ONLY")
+    if st.button("🎵  Post to TikTok", type="primary", use_container_width=True, disabled=not ready, key=k + "go"):
+        with st.spinner("Sending to TikTok…"):
+            try:
+                pid = tt.post(video_bytes(c["video_asset"]), cap, privacy, allow_comment, allow_duet,
+                              allow_stitch, your_brand, branded)
+                s = tt.status(pid)
+            except Exception as e:
+                st.error(f"TikTok post failed: {str(e)[:300]}")
+                return
+        if s.get("status") == "FAILED":
+            st.error(f"TikTok said it failed: {s.get('fail_reason', 'unknown')}")
+        elif s.get("status") == "PUBLISH_COMPLETE":
+            st.success("✅ Posted to TikTok!")
+            st.balloons()
+        else:
+            st.success("✅ Sent! TikTok is still processing it — it can take a few minutes to show on your profile.")
+
+
+@st.dialog("Post")
 def post_dialog(c, title, desc):
+    if TT_REFRESH:
+        tiktok_post_block(c, title, desc)
+        st.divider()
     if YT_REFRESH:
         st.markdown("**🚀 Upload straight to ViceClips**")
         t = st.text_input("Title", value=title, max_chars=100)
@@ -918,6 +987,42 @@ YT_ID, YT_SECRET = st.secrets.get("YT_CLIENT_ID", ""), st.secrets.get("YT_CLIENT
 YT_REFRESH, YT_REDIRECT = st.secrets.get("YT_REFRESH_TOKEN", ""), st.secrets.get("YT_REDIRECT_URI", "")
 
 
+TT_KEY, TT_SECRET = st.secrets.get("TT_CLIENT_KEY", ""), st.secrets.get("TT_CLIENT_SECRET", "")
+TT_REFRESH = st.secrets.get("TT_REFRESH_TOKEN", "")
+TT_REDIRECT = st.secrets.get("TT_REDIRECT_URI", "https://appapppy-ajr2ujs2kszt3qtmcw5xtu.streamlit.app")
+
+
+@st.cache_resource(ttl=20 * 3600, show_spinner=False)
+def tt_client():
+    tok = ttapi.refresh(ytapi.clean(TT_KEY), ytapi.clean(TT_SECRET), ytapi.clean(TT_REFRESH))
+    return ttapi.TikTok(tok["access_token"])
+
+
+def tiktok_section():
+    """Connect TikTok (Login Kit)."""
+    code, state = st.query_params.get("code"), st.query_params.get("state")
+    if code and ttapi.is_tiktok_state(state):
+        try:
+            tok = ttapi.exchange_code(ytapi.clean(TT_KEY), ytapi.clean(TT_SECRET), TT_REDIRECT, code)
+            st.success("TikTok connected! Last step: copy this line and add it to Streamlit Secrets.")
+            st.code(f'TT_REFRESH_TOKEN = "{tok.get("refresh_token", "")}"', language=None)
+        except Exception as e:
+            st.error(f"Couldn't connect TikTok: {str(e)[:200]}")
+        st.query_params.clear()
+        return
+    if not (TT_KEY and TT_SECRET):
+        st.caption("TikTok: add TT_CLIENT_KEY and TT_CLIENT_SECRET to Streamlit Secrets to connect.")
+        return
+    if not TT_REFRESH:
+        st.link_button("🎵 Connect TikTok", ttapi.auth_url(ytapi.clean(TT_KEY), TT_REDIRECT), type="primary")
+        return
+    try:
+        u = tt_client().user()
+        st.caption(f"🎵 TikTok connected: **{u.get('display_name', 'ViceClips')}**")
+    except Exception as e:
+        st.warning(f"TikTok connection problem: {str(e)[:200]}")
+
+
 @st.cache_data(ttl=900, show_spinner="Loading YouTube stats…")
 def yt_snapshot():
     return ytapi.snapshot(ytapi.YouTube(YT_ID, YT_SECRET, YT_REFRESH))
@@ -926,7 +1031,7 @@ def yt_snapshot():
 def youtube_section():
     """Connect YouTube, or show real channel stats."""
     code = st.query_params.get("code")
-    if code and YT_ID:
+    if code and YT_ID and not ttapi.is_tiktok_state(st.query_params.get("state")):
         try:
             tok = ytapi.exchange_code(YT_ID, YT_SECRET, YT_REDIRECT, code)
             st.success("YouTube connected! One last step: copy this and add it to BOTH Streamlit Secrets and "
@@ -978,6 +1083,7 @@ def youtube_section():
 def page_analytics():
     clips, posted, fb = load_clips(), load_posted(), load_feedback()
     st.title("Analytics")
+    tiktok_section()
     youtube_section()
     report, _ = gh.read_json("reports/latest.json")
     if report.get("text"):
