@@ -1021,6 +1021,7 @@ def tiktok_section():
     try:
         u = tt_client().user()
         st.markdown(f"🎵 **TikTok** — ✅ {html.escape(u.get('display_name', 'connected'))}")
+        st.link_button("Reconnect TikTok", ttapi.auth_url(ytapi.clean(TT_KEY), TT_REDIRECT))
     except Exception as e:
         st.markdown(f"🎵 **TikTok** — ⚠️ {html.escape(str(e)[:150])}")
 
