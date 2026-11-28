@@ -808,5 +808,13 @@
     "streamer": "caseoh_",
     "source": "Scheduled",
     "at": "2026-11-28T22:03:00+00:00"
+  },
+  "jynxzi_20261125_220300": {
+    "rating": 1,
+    "comment": "",
+    "approved": true,
+    "streamer": "jynxzi",
+    "source": "Scheduled",
+    "at": "2026-11-28T22:06:54+00:00"
   }
 }
