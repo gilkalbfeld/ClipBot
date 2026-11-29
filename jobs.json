@@ -414,5 +414,12 @@
     "message": "Posted “Why did Kai Cenat want to take his pants off? 👖” → https://youtube.com/shorts/nOawrfKwkj4",
     "finished_at": "2026-11-29T14:09:27+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46271174021"
+  },
+  "autopost_46287960110": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-11-29T17:09:56+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46287960110"
   }
 }
