@@ -421,5 +421,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-11-29T17:09:56+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46287960110"
+  },
+  "autopost_46304832152": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Jynxzi screams trying to figure out how to parachute 🪂” → https://youtube.com/shorts/Fh9buzFES-A",
+    "finished_at": "2026-11-29T20:09:59+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46304832152"
   }
 }
