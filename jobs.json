@@ -407,5 +407,12 @@
     "message": "Posted “Cohhcarnage meets Herbert the tough grandpa 💀” → https://youtube.com/shorts/hjHBnKLvd4I",
     "finished_at": "2026-11-29T05:25:51+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46229050421"
+  },
+  "autopost_46271174021": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did Kai Cenat want to take his pants off? 👖” → https://youtube.com/shorts/nOawrfKwkj4",
+    "finished_at": "2026-11-29T14:09:27+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46271174021"
   }
 }
