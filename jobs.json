@@ -442,5 +442,12 @@
     "message": "Posted “ohnePixel saw WHAT about Lucia? 😳” → https://youtube.com/shorts/HPIyQWxwrDo",
     "finished_at": "2026-11-29T23:24:52+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46323121399"
+  },
+  "autopost_46339121295": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did Lacy lose all his game progress? 📉” → https://youtube.com/shorts/ANQ8hoeP7sw",
+    "finished_at": "2026-11-30T02:10:31+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46339121295"
   }
 }
