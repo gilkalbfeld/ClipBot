@@ -4,18 +4,26 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 317,
-    "videos": 37,
+    "views": 313,
+    "videos": 41,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "kaicenat": {
+      "videos": 6,
+      "avg_views": 0
+    },
+    "lacy": {
+      "videos": 5,
+      "avg_views": 0
+    },
+    "ohnePixel": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "jynxzi": {
       "videos": 3,
-      "avg_views": 1
-    },
-    "kaicenat": {
-      "videos": 5,
-      "avg_views": 1
+      "avg_views": 0
     },
     "CohhCarnage": {
       "videos": 1,
@@ -65,10 +73,6 @@
       "videos": 1,
       "avg_views": 0
     },
-    "lacy": {
-      "videos": 4,
-      "avg_views": 2
-    },
     "IShowSpeed": {
       "videos": 1,
       "avg_views": 0
@@ -79,33 +83,57 @@
     }
   },
   "by_hashtag": {
-    "#gaming": {
-      "videos": 34,
+    "#drbill": {
+      "videos": 1,
       "avg_views": 1
+    },
+    "#gaming": {
+      "videos": 38,
+      "avg_views": 0
     },
     "#gta6": {
-      "videos": 37,
-      "avg_views": 9
+      "videos": 41,
+      "avg_views": 8
     },
     "#gta6funnymoments": {
-      "videos": 34,
-      "avg_views": 1
+      "videos": 38,
+      "avg_views": 0
     },
     "#gtavi": {
-      "videos": 37,
-      "avg_views": 9
+      "videos": 41,
+      "avg_views": 8
+    },
+    "#kaicenat": {
+      "videos": 7,
+      "avg_views": 1
+    },
+    "#shorts": {
+      "videos": 41,
+      "avg_views": 8
+    },
+    "#lacy": {
+      "videos": 5,
+      "avg_views": 0
+    },
+    "#rage": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#gta6lucia": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#ohnepixel": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#aryssa614": {
+      "videos": 1,
+      "avg_views": 0
     },
     "#jynxzi": {
       "videos": 5,
       "avg_views": 60
-    },
-    "#shorts": {
-      "videos": 37,
-      "avg_views": 9
-    },
-    "#kaicenat": {
-      "videos": 6,
-      "avg_views": 1
     },
     "#cohhcarnage": {
       "videos": 1,
@@ -129,7 +157,7 @@
     },
     "#gta6funny": {
       "videos": 5,
-      "avg_views": 2
+      "avg_views": 1
     },
     "#gta6clips": {
       "videos": 2,
@@ -179,10 +207,6 @@
       "videos": 1,
       "avg_views": 2
     },
-    "#ohnepixel": {
-      "videos": 1,
-      "avg_views": 0
-    },
     "#zoreee": {
       "videos": 1,
       "avg_views": 1
@@ -197,15 +221,11 @@
     },
     "#jynxzigta6": {
       "videos": 1,
-      "avg_views": 2
-    },
-    "#lacy": {
-      "videos": 4,
-      "avg_views": 2
+      "avg_views": 0
     },
     "#gta6gameplay": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#jason": {
       "videos": 1,
@@ -226,29 +246,29 @@
   },
   "by_length": {
     "under_20s": {
-      "videos": 3,
+      "videos": 2,
       "max": 20,
-      "avg_pct_watched": 18.7,
+      "avg_pct_watched": 28.1,
       "avg_views": 0
     },
     "20-30s": {
       "videos": 6,
       "max": 30,
-      "avg_pct_watched": 61.4,
+      "avg_pct_watched": 38.4,
       "avg_views": 1
     },
     "30-40s": {
       "videos": 4,
       "max": 40,
-      "avg_pct_watched": 42.6,
-      "avg_views": 1
+      "avg_pct_watched": 21.8,
+      "avg_views": 0
     },
     "40s+": {
-      "videos": 8,
+      "videos": 5,
       "max": 999,
-      "avg_pct_watched": 73.7,
-      "avg_views": 39
+      "avg_pct_watched": 25.7,
+      "avg_views": 61
     }
   },
-  "date": "2026-11-29"
+  "date": "2026-11-30"
 }
