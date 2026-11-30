@@ -491,5 +491,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-11-30T20:09:05+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46502742435"
+  },
+  "autopost_46533785971": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “aryssa614 chases the guy who stole her chicken 🍗” → https://youtube.com/shorts/GytjDFKecTI",
+    "finished_at": "2026-11-30T23:09:43+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46533785971"
   }
 }
