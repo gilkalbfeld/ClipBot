@@ -512,5 +512,12 @@
     "message": "Posted “Why did stableronaldo just say that 100 times? 💀” → https://youtube.com/shorts/akm3RD9qYMI",
     "finished_at": "2026-12-01T05:10:07+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46580825279"
+  },
+  "autopost_46600400605": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Lacy screams as the getaway car dies right at the end! 💀” → https://youtube.com/shorts/m4x9kSl6BoE",
+    "finished_at": "2026-12-01T07:42:12+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46600400605"
   }
 }
