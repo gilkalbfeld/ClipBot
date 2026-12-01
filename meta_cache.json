@@ -7934,5 +7934,92 @@
     "caption_words": 4,
     "source_url": "https://www.twitch.tv/lilypichu/clip/AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma",
     "platform": "twitch"
+  },
+  "817280280": {
+    "youtube_title": "Wait is that actually Ron in the game, Joe Bartolozzi? 🤨",
+    "youtube_description": "Wait is that actually Ron in the game, Joe Bartolozzi? 🤨\n\n🎮 Clip from twitch.tv/joe_bartolozzi — go show them love!\nOriginal: https://www.twitch.tv/joe_bartolozzi/clip/CuriousVictoriousTapirKeepo-pizs9ZdMzfs9s_R1\n\nFollow ViceClips for the best GTA 6 clips every day 🌴\n\n#gta6 #gtavi #shorts #joe_bartolozzi #joebartolozzi #stableronaldo #gta6funnymoments #gaming",
+    "youtube_tags": [
+      "gta 6",
+      "gta vi",
+      "gta 6 funny moments",
+      "Joe_Bartolozzi",
+      "Joe_Bartolozzi gta 6",
+      "twitch clips"
+    ],
+    "ai_score": 7.0,
+    "ai_reason": "Joe Bartolozzi realizes Stable Ronaldo is actually in the game.",
+    "ai_summary": "Joe Bartolozzi is playing a GTA roleplay scenario and suddenly realizes that Stable Ron is actually present in the stream he is watching, completely breaking his focus.",
+    "ai_tags": [
+      "joe bartolozzi",
+      "gta 6",
+      "stable ronaldo",
+      "gta rp",
+      "twitch streamer",
+      "funny moment"
+    ],
+    "hook": "WAIT IS THAT RON",
+    "streamer": "Joe_Bartolozzi",
+    "layout": "bars",
+    "caption_words": 2,
+    "source_url": "https://www.twitch.tv/joe_bartolozzi/clip/CuriousVictoriousTapirKeepo-pizs9ZdMzfs9s_R1",
+    "platform": "twitch"
+  },
+  "817280288": {
+    "youtube_title": "sashagrey roasts the bad script 🎬",
+    "youtube_description": "sashagrey roasts the bad script 🎬\n\n🎮 Clip from twitch.tv/sashagrey — go show them love!\nOriginal: https://www.twitch.tv/sashagrey/clip/FaintBumblingRuffTakeNRG-UaP9XrSH5kf0ULJt\n\nFollow ViceClips for the best GTA 6 clips every day 🌴\n\n#gta6 #gtavi #shorts #sashagrey #twitch #gta6funnymoments #gaming",
+    "youtube_tags": [
+      "gta 6",
+      "gta vi",
+      "gta 6 funny moments",
+      "sashagrey",
+      "sashagrey gta 6",
+      "twitch clips"
+    ],
+    "ai_score": 4.0,
+    "ai_reason": "Sasha Grey makes a quick comment about a bad script.",
+    "ai_summary": "Sasha Grey plays GTA 6 and comments on a bad script during a laggy moment.",
+    "ai_tags": [
+      "sashagrey",
+      "gta6",
+      "twitch",
+      "streamer",
+      "funny",
+      "lag"
+    ],
+    "hook": "BAD SCRIPT",
+    "streamer": "sashagrey",
+    "layout": "blur",
+    "caption_words": 3,
+    "source_url": "https://www.twitch.tv/sashagrey/clip/FaintBumblingRuffTakeNRG-UaP9XrSH5kf0ULJt",
+    "platform": "twitch"
+  },
+  "817280290": {
+    "youtube_title": "realkatieb tries to whistle 💀",
+    "youtube_description": "realkatieb tries to whistle 💀\n\n🎮 Clip from twitch.tv/realkatieb — go show them love!\nOriginal: https://www.twitch.tv/realkatieb/clip/HonorablePreciousAubergineHassaanChop-4bam4jsU2EzDrrFt\n\nFollow ViceClips for the best GTA 6 clips every day 🌴\n\n#gta6 #gtavi #shorts #realkatieb #twitch #gta6funnymoments #gaming",
+    "youtube_tags": [
+      "gta 6",
+      "gta vi",
+      "gta 6 funny moments",
+      "RealKatieB",
+      "RealKatieB gta 6",
+      "twitch clips"
+    ],
+    "ai_score": 4.0,
+    "ai_reason": "realkatieb tries to whistle on stream.",
+    "ai_summary": "Streamer realkatieb attempts to whistle into her microphone and assesses her own vocal performance.",
+    "ai_tags": [
+      "realkatieb",
+      "gta 6",
+      "twitch",
+      "streamer",
+      "funny",
+      "whistle"
+    ],
+    "hook": "CAN I TRY A WHISTLE",
+    "streamer": "RealKatieB",
+    "layout": "bars",
+    "caption_words": 3,
+    "source_url": "https://www.twitch.tv/realkatieb/clip/HonorablePreciousAubergineHassaanChop-4bam4jsU2EzDrrFt",
+    "platform": "twitch"
   }
 }
