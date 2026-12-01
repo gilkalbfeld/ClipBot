@@ -533,5 +533,12 @@
     "message": "Posted “\"Welcome to Counter Strike\" — ohnePixel in GTA 6 🥊” → https://youtube.com/shorts/3ZZxf1x3mBw",
     "finished_at": "2026-12-01T16:05:40+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46686226926"
+  },
+  "autopost_46706973731": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-01T17:51:28+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46706973731"
   }
 }
