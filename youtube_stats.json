@@ -5,10 +5,14 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 309,
-    "videos": 50,
+    "videos": 51,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "kaicenat": {
+      "videos": 7,
+      "avg_views": 0
+    },
     "roflgator": {
       "videos": 1,
       "avg_views": 0
@@ -31,10 +35,6 @@
     },
     "moosetaffy": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "kaicenat": {
-      "videos": 6,
       "avg_views": 0
     },
     "lacy": {
@@ -100,32 +100,36 @@
   },
   "by_hashtag": {
     "#gaming": {
-      "videos": 47,
+      "videos": 48,
       "avg_views": 0
     },
     "#gta6": {
-      "videos": 50,
+      "videos": 51,
+      "avg_views": 6
+    },
+    "#gta6funnymoments": {
+      "videos": 48,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 51,
+      "avg_views": 6
+    },
+    "#kaicenat": {
+      "videos": 8,
+      "avg_views": 1
+    },
+    "#shorts": {
+      "videos": 51,
       "avg_views": 6
     },
     "#gta6funny": {
       "videos": 8,
       "avg_views": 0
     },
-    "#gta6funnymoments": {
-      "videos": 47,
-      "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 50,
-      "avg_views": 6
-    },
     "#roflgator": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 50,
-      "avg_views": 6
     },
     "#cohhcarnage": {
       "videos": 2,
@@ -161,10 +165,6 @@
     },
     "#drbill": {
       "videos": 1,
-      "avg_views": 1
-    },
-    "#kaicenat": {
-      "videos": 7,
       "avg_views": 1
     },
     "#rage": {
