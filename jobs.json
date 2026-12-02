@@ -582,5 +582,12 @@
     "message": "Posted “Speed yells during a chaotic robbery 😭” → https://youtube.com/shorts/OG61F0ioY9I",
     "finished_at": "2026-12-02T14:08:45+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46898943425"
+  },
+  "autopost_46931724512": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did CaseOh say \"Oh me first naughty boy\"? 😳” → https://youtube.com/shorts/MifG9eT99nQ",
+    "finished_at": "2026-12-02T17:16:15+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46931724512"
   }
 }
