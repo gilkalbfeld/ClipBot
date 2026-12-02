@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T11:11:13+00:00",
+  "updated": "2026-12-02T12:51:20+00:00",
   "ratings": 105,
   "streamer_weight": {
     "lacy": 0.15,
     "jynxzi": 3,
     "xqc": 0.3,
     "kaicenat": 0.15,
-    "caseoh_": 0.28,
+    "caseoh_": 1.14,
     "ishowspeed": 1.5
   },
   "spike_mult": {
@@ -40,7 +40,7 @@
     "kaicenat's videos get fewer views on YouTube \u2014 lower priority",
     "lacy's videos get fewer views on YouTube \u2014 lower priority",
     "jynxzi's videos get fewer views on YouTube \u2014 lower priority",
-    "caseoh_'s videos get fewer views on YouTube \u2014 lower priority",
+    "caseoh_'s videos get 2.0x your average views on YouTube \u2014 prioritising them",
     "ishowspeed's videos get 2.0x your average views on YouTube \u2014 prioritising them",
     "Shorts up to 50s hold viewers best on your channel \u2014 cutting clips to that",
     "You told me: min_ai_score = 9"
