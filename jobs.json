@@ -554,5 +554,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-01T23:07:43+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46766446768"
+  },
+  "autopost_46792476818": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why is Paul getting yelled at by Cohhcarnage? 💀” → https://youtube.com/shorts/spucGSUWV7s",
+    "finished_at": "2026-12-02T02:07:26+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/46792476818"
   }
 }
