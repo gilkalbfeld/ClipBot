@@ -645,7 +645,10 @@
     "title": "Where my license plate at, CaseOh? 🚗",
     "label": "Start +0s · end +20s",
     "kind": "edit",
-    "status": "running",
-    "started_at": "2026-12-03T21:09:56+00:00"
+    "status": "done",
+    "started_at": "2026-12-03T21:09:56+00:00",
+    "message": "Re-cut done — new version is 36s long",
+    "finished_at": "2026-12-03T21:20:43+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47203697374"
   }
 }
