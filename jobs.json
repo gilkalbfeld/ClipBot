@@ -610,5 +610,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-03T02:07:30+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47016964043"
+  },
+  "autopost_47040090604": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why are there no doctors at the hospital in roflgator's GTA 6? 🩺” → https://youtube.com/shorts/vcFQm-muu5A",
+    "finished_at": "2026-12-03T05:07:03+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47040090604"
   }
 }
