@@ -650,5 +650,12 @@
     "message": "Re-cut done — new version is 36s long",
     "finished_at": "2026-12-03T21:20:43+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47203697374"
+  },
+  "autopost_47224412803": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Speed accidentally deleted the game 💀” → https://youtube.com/shorts/8WZzG2W1NyI",
+    "finished_at": "2026-12-03T23:09:03+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47224412803"
   }
 }
