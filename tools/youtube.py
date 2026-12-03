@@ -21,12 +21,14 @@ ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
 
 
 # ---------------- login ----------------
-def auth_url(client_id, redirect_uri):
-    return "https://accounts.google.com/o/oauth2/v2/auth?" + urlencode({
-        "client_id": client_id, "redirect_uri": redirect_uri, "response_type": "code",
-        "scope": " ".join(SCOPES), "access_type": "offline", "prompt": "consent",
-        "include_granted_scopes": "true",
-    })
+def auth_url(client_id, redirect_uri, state="", pick_account=False):
+    q = {"client_id": client_id, "redirect_uri": redirect_uri, "response_type": "code",
+         "scope": " ".join(SCOPES), "access_type": "offline",
+         "prompt": "select_account consent" if pick_account else "consent",
+         "include_granted_scopes": "true"}
+    if state:
+        q["state"] = state
+    return "https://accounts.google.com/o/oauth2/v2/auth?" + urlencode(q)
 
 
 def exchange_code(client_id, client_secret, redirect_uri, code):

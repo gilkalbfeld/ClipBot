@@ -340,6 +340,7 @@ def post_dialog(c, title, desc):
         st.divider()
     if YT_REFRESH:
         st.markdown("**🚀 Upload straight to ViceClips**")
+        channel = st.radio("Channel", ["ViceClips", YT_NAME_2], horizontal=True) if YT_REFRESH_2 else "ViceClips"
         t = st.text_input("Title", value=title, max_chars=100)
         when = st.radio("When", ["Post now", "Unlisted (only people with the link)", "Private (just me)"],
                         horizontal=False)
@@ -349,7 +350,7 @@ def post_dialog(c, title, desc):
             tags = info.get("youtube_tags") or []
             with st.spinner("Uploading to YouTube… (about 30 seconds)"):
                 try:
-                    yt = ytapi.YouTube(YT_ID, YT_SECRET, YT_REFRESH)
+                    yt = ytapi.YouTube(YT_ID, YT_SECRET, YT_REFRESH if channel == "ViceClips" else YT_REFRESH_2)
                     from tools.safety import safe_title
                     t = safe_title(t)
                     vid = ytapi.upload(yt, video_bytes(c["video_asset"]), t, desc.replace(title, t, 1),
@@ -358,7 +359,8 @@ def post_dialog(c, title, desc):
                     st.error(f"Upload failed: {str(e)[:300]}")
                     return
             url = f"https://youtube.com/shorts/{vid}"
-            gh.set_posted(c["id"], url)
+            if channel == "ViceClips":
+                gh.set_posted(c["id"], url)
             refresh()
             st.success(f"✅ Uploaded! [Open on YouTube]({url})")
             st.balloons()
@@ -985,6 +987,8 @@ def chat_box():
 
 YT_ID, YT_SECRET = st.secrets.get("YT_CLIENT_ID", ""), st.secrets.get("YT_CLIENT_SECRET", "")
 YT_REFRESH, YT_REDIRECT = st.secrets.get("YT_REFRESH_TOKEN", ""), st.secrets.get("YT_REDIRECT_URI", "")
+YT_REFRESH_2 = st.secrets.get("YT_REFRESH_TOKEN_2", "")          # second (test) channel
+YT_NAME_2 = st.secrets.get("YT_CHANNEL_2_NAME", "Test channel")
 
 
 TT_KEY, TT_SECRET = st.secrets.get("TT_CLIENT_KEY", ""), st.secrets.get("TT_CLIENT_SECRET", "")
@@ -1049,6 +1053,15 @@ def yt_snapshot():
 def youtube_section():
     """YouTube account row: finishes the login when coming back, else returns the stats snapshot."""
     code = st.query_params.get("code")
+    if code and YT_ID and st.query_params.get("state") == "yt2":
+        try:
+            tok = ytapi.exchange_code(YT_ID, YT_SECRET, YT_REDIRECT, code)
+            st.success("Second channel connected! Copy this line into Streamlit Secrets, save, and reboot.")
+            st.code(f'YT_REFRESH_TOKEN_2 = "{tok.get("refresh_token", "")}"', language=None)
+        except Exception as e:
+            st.error(f"Couldn't connect: {str(e)[:200]}")
+        st.query_params.clear()
+        return None
     if code and YT_ID and not ttapi.is_tiktok_state(st.query_params.get("state")):
         try:
             tok = ytapi.exchange_code(YT_ID, YT_SECRET, YT_REDIRECT, code)
@@ -1071,7 +1084,9 @@ def youtube_section():
     except Exception as e:
         st.markdown(f"▶️ **YouTube** — ⚠️ {html.escape(str(e)[:150])}")
         return None
-    st.markdown("▶️ **YouTube** — ✅ ViceClips")
+    st.markdown("▶️ **YouTube** — ✅ ViceClips" + (f" · ✅ {html.escape(YT_NAME_2)}" if YT_REFRESH_2 else ""))
+    if not YT_REFRESH_2:
+        st.link_button("➕ Connect a second channel", ytapi.auth_url(YT_ID, YT_REDIRECT, "yt2", pick_account=True))
     return snap
 
 
