@@ -562,6 +562,15 @@ def card(c, posted, show_badge=False, mode="library"):
                 st.caption("✂️ Being edited — see the Editor page")
             elif st.button("✂️ Fix timing", key="fix" + c["id"], use_container_width=True):
                 recut_dialog(c, title)
+            elif info.get("layout") != "facecam" and st.button("🎥 Facecam version", key="fc" + c["id"],
+                                                                use_container_width=True,
+                                                                help="Streamer's camera big on top, game below"):
+                gh.start_job("edit", "recut.yml", {"clip_id": c["id"], "start_shift": "0", "end_shift": "0",
+                                                   "layout": "facecam"},
+                             {"clip_id": c["id"], "num": c.get("num"), "title": title, "label": "Facecam version"})
+                refresh()
+                st.session_state.page = "Editor"
+                st.rerun()
             if not is_posted and mode != "new" and st.button("✅ Mark posted", key="mp" + c["id"],
                                                              use_container_width=True):
                 mark_posted(c)

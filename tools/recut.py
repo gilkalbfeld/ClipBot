@@ -145,7 +145,13 @@ def main():
         from edit.make_vertical import make_srt, make_vertical
         from edit.download import has_audio
         model = WhisperModel("base", device="cpu", compute_type="int8")
-        layout = info.get("layout", "blur")
+        layout = os.environ.get("LAYOUT") or info.get("layout", "blur")
+        if layout == "facecam":
+            from edit.facecam import find_cam
+            if not find_cam(raw):
+                say("Couldn't find a facecam in this clip, so it was left as it was")
+                return
+        info["layout"] = layout
         words = info.get("caption_words", 3)
         srt = os.path.join(d, "c.srt")
         caps = info.get("captions", True) and has_audio(raw) and make_srt(model, raw, srt, words)

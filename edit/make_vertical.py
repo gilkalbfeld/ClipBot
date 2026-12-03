@@ -81,7 +81,12 @@ def hook_font():
 
 
 def make_vertical(video, srt_path, out_path, has_caps, layout, hook=""):
-    chain = LAYOUTS[layout]
+    if layout == "facecam":   # streamer's cam on top, game below (falls back if no cam is found)
+        from edit.facecam import chain as cam_chain
+        chain = cam_chain(video) or LAYOUTS["blur"]
+    else:
+        chain = LAYOUTS.get(layout, LAYOUTS["blur"])
+    hook_y = "640-text_h/2" if layout == "facecam" else "230"
     # big hook text at the top for the first ~3 seconds (stops the scroll)
     hook = re.sub(r"[^\w\s!?'.,$&-]", "", hook or "").strip().upper()[:40]
     font = hook_font() if hook else ""
@@ -97,7 +102,7 @@ def make_vertical(video, srt_path, out_path, has_caps, layout, hook=""):
         with open(hook_file, "w") as f:
             f.write("\n".join(lines[:2]))
         chain += (f",drawtext=fontfile='{font}':textfile='{hook_file}':fontsize=76:fontcolor=white:"
-                  f"borderw=6:bordercolor=black:line_spacing=12:x=(w-text_w)/2:y=230:enable='lt(t,3.2)'")
+                  f"borderw=6:bordercolor=black:line_spacing=12:x=(w-text_w)/2:y={hook_y}:enable='lt(t,3.2)'")
     if has_caps:
         style = (
             "FontSize=64,Bold=1,Outline=4,Shadow=0,"
@@ -152,6 +157,8 @@ if __name__ == "__main__":
         words_per = weighted_choice(CAPTION_WORDS, "words_weight")
 
         srt = os.path.join(OUT_DIR, f"{clip['id']}.srt")
+        from edit.facecam import choose_layout
+        layout = choose_layout(src, layout, verdict, clip["broadcaster_name"])
         has_caps = verdict.get("captions", True) and make_srt(model, src, srt, words_per)
         out = os.path.join(OUT_DIR, f"{clip['id']}_vertical.mp4")
         make_vertical(src, srt, out, has_caps, layout, verdict.get("hook", ""))

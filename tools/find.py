@@ -58,6 +58,8 @@ def render(src, streamer, url, verdict, source_type, model, extra=None):
     layout = weighted_choice(LAYOUTS, "layout_weight")
     words = weighted_choice(CAPTION_WORDS, "words_weight")
     srt = os.path.join(OUT, cid + ".srt")
+    from edit.facecam import choose_layout
+    layout = choose_layout(src, layout, verdict, streamer)
     caps = (verdict or {}).get("captions", True) and has_audio(src) and make_srt(model, src, srt, words)
     out = os.path.join(OUT, cid + "_vertical.mp4")
     make_vertical(src, srt, out, caps, layout, (verdict or {}).get("hook", ""))

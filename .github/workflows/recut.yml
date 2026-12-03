@@ -15,6 +15,9 @@ on:
       end_shift:
         description: "Seconds to move the end (positive = longer)"
         default: "0"
+      layout:
+        description: "New layout (e.g. facecam), blank = keep"
+        default: ""
 
 permissions:
   contents: write
@@ -34,6 +37,7 @@ jobs:
           CLIP_ID: ${{ inputs.clip_id }}
           START_SHIFT: ${{ inputs.start_shift }}
           END_SHIFT: ${{ inputs.end_shift }}
+          LAYOUT: ${{ inputs.layout }}
           GH_TOKEN: ${{ github.token }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
