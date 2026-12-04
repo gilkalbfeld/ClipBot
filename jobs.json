@@ -657,5 +657,12 @@
     "message": "Posted “Speed accidentally deleted the game 💀” → https://youtube.com/shorts/8WZzG2W1NyI",
     "finished_at": "2026-12-03T23:09:03+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47224412803"
+  },
+  "autopost_47271645232": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “CaseOh fights an NPC Karen yelling about her kids 💀” → https://youtube.com/shorts/ZOqbTOHSIOw",
+    "finished_at": "2026-12-04T05:09:32+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47271645232"
   }
 }
