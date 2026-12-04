@@ -685,5 +685,12 @@
     "message": "Posted “Speed keeps asking Where's Jason that bro? 🏨” → https://youtube.com/shorts/TaKd3rS8fxo",
     "finished_at": "2026-12-04T17:10:43+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47383863836"
+  },
+  "autopost_47415750802": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Speed almost got eaten by an alligator 🐊” → https://youtube.com/shorts/vFYiOZYsPQk",
+    "finished_at": "2026-12-04T20:11:20+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47415750802"
   }
 }
