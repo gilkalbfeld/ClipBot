@@ -664,5 +664,12 @@
     "message": "Posted “CaseOh fights an NPC Karen yelling about her kids 💀” → https://youtube.com/shorts/ZOqbTOHSIOw",
     "finished_at": "2026-12-04T05:09:32+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47271645232"
+  },
+  "autopost_47303763630": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-04T09:09:36+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47303763630"
   }
 }
