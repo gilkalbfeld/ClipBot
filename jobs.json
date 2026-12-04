@@ -692,5 +692,12 @@
     "message": "Posted “Speed almost got eaten by an alligator 🐊” → https://youtube.com/shorts/vFYiOZYsPQk",
     "finished_at": "2026-12-04T20:11:20+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47415750802"
+  },
+  "autopost_47433543099": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “CaseOh gets roasted by a random Karen in GTA 6 💀” → https://youtube.com/shorts/ffz47MpJSZA",
+    "finished_at": "2026-12-04T21:58:59+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47433543099"
   }
 }
