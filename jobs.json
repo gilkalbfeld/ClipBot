@@ -706,5 +706,12 @@
     "message": "Posted “Speed pressed the wrong button and ruined his save file 💀” → https://youtube.com/shorts/wwC09eopOLQ",
     "finished_at": "2026-12-04T23:40:57+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47448551065"
+  },
+  "autopost_47465409909": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-05T02:06:20+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47465409909"
   }
 }
