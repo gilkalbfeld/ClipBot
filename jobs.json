@@ -762,5 +762,12 @@
     "message": "Posted “Speed saw that exact same thing happen ten times 💀” → https://youtube.com/shorts/4Op-vRkH4QQ",
     "finished_at": "2026-12-05T23:07:46+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47580565397"
+  },
+  "autopost_47580869059": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did Speed jump off that bridge? 🌉” → https://youtube.com/shorts/P5IBOiJ2RGI",
+    "finished_at": "2026-12-05T23:10:29+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47580869059"
   }
 }
