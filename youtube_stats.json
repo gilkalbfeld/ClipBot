@@ -4,22 +4,22 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 340,
-    "videos": 67,
+    "views": 341,
+    "videos": 69,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
-    "ishowspeed": {
-      "videos": 10,
+    "caseoh_": {
+      "videos": 8,
       "avg_views": 0
     },
-    "caseoh_": {
-      "videos": 7,
+    "ishowspeed": {
+      "videos": 11,
       "avg_views": 0
     },
     "Aryssa614": {
       "videos": 3,
-      "avg_views": 0
+      "avg_views": 1
     },
     "PunkCafe": {
       "videos": 1,
@@ -39,11 +39,11 @@
     },
     "kaicenat": {
       "videos": 7,
-      "avg_views": 0
+      "avg_views": 1
     },
     "CohhCarnage": {
       "videos": 2,
-      "avg_views": 1
+      "avg_views": 2
     },
     "ohnepixel": {
       "videos": 2,
@@ -55,7 +55,7 @@
     },
     "moosetaffy": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 2
     },
     "lacy": {
       "videos": 5,
@@ -107,32 +107,44 @@
     }
   },
   "by_hashtag": {
+    "#caseoh": {
+      "videos": 11,
+      "avg_views": 1
+    },
+    "#caseohgta6": {
+      "videos": 6,
+      "avg_views": 0
+    },
     "#gaming": {
-      "videos": 64,
+      "videos": 66,
       "avg_views": 0
     },
     "#gta6": {
-      "videos": 67,
+      "videos": 69,
       "avg_views": 5
     },
     "#gta6funnymoments": {
-      "videos": 64,
+      "videos": 66,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 69,
+      "avg_views": 5
+    },
+    "#shorts": {
+      "videos": 69,
+      "avg_views": 5
+    },
+    "#speed": {
+      "videos": 14,
+      "avg_views": 0
+    },
+    "#speedgta6": {
+      "videos": 3,
       "avg_views": 0
     },
     "#gtaiv": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 67,
-      "avg_views": 5
-    },
-    "#shorts": {
-      "videos": 67,
-      "avg_views": 5
-    },
-    "#speed": {
-      "videos": 13,
       "avg_views": 0
     },
     "#gtav": {
@@ -143,20 +155,8 @@
       "videos": 9,
       "avg_views": 0
     },
-    "#caseoh": {
-      "videos": 10,
-      "avg_views": 0
-    },
-    "#caseohgta6": {
-      "videos": 5,
-      "avg_views": 0
-    },
     "#gta6gameplay": {
       "videos": 3,
-      "avg_views": 0
-    },
-    "#speedgta6": {
-      "videos": 2,
       "avg_views": 0
     },
     "#gta6funny": {
@@ -173,7 +173,7 @@
     },
     "#aryssa614": {
       "videos": 4,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#gta6clips": {
       "videos": 3,
@@ -205,7 +205,7 @@
     },
     "#cohhcarnage": {
       "videos": 2,
-      "avg_views": 1
+      "avg_views": 2
     },
     "#ohnepixel": {
       "videos": 3,
@@ -225,15 +225,15 @@
     },
     "#funnystreamer": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 2
     },
     "#moosetaffy": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 2
     },
     "#drbill": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 2
     },
     "#rage": {
       "videos": 1,
@@ -245,11 +245,11 @@
     },
     "#jynxzi": {
       "videos": 5,
-      "avg_views": 60
+      "avg_views": 61
     },
     "#gta6npcs": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#alekslevo": {
       "videos": 1,
@@ -306,27 +306,27 @@
   },
   "by_length": {
     "under_20s": {
-      "videos": 3,
+      "videos": 9,
       "max": 20,
-      "avg_pct_watched": 10.1,
-      "avg_views": 0
+      "avg_pct_watched": 63.6,
+      "avg_views": 1
     },
     "20-30s": {
-      "videos": 6,
+      "videos": 11,
       "max": 30,
-      "avg_pct_watched": 4.6,
-      "avg_views": 0
+      "avg_pct_watched": 20.4,
+      "avg_views": 1
     },
     "30-40s": {
-      "videos": 8,
+      "videos": 7,
       "max": 40,
-      "avg_pct_watched": 2.7,
-      "avg_views": 0
+      "avg_pct_watched": 8.2,
+      "avg_views": 1
     },
     "40s+": {
       "videos": 8,
       "max": 999,
-      "avg_pct_watched": 22.9,
+      "avg_pct_watched": 23.8,
       "avg_views": 39
     }
   },
