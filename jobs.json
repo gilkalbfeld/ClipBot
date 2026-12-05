@@ -741,5 +741,12 @@
     "message": "Posted “Speed yells 'Girl gone my damn stream bro' over a deleted save 💀” → https://youtube.com/shorts/f3kBeqmEAOU",
     "finished_at": "2026-12-05T14:15:24+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47529377940"
+  },
+  "autopost_47545780124": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-05T17:06:24+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47545780124"
   }
 }
