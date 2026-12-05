@@ -720,5 +720,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-05T04:16:01+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47477606780"
+  },
+  "autopost_47486593324": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Speed spots a GTA IV character in Vice City 💀” → https://youtube.com/shorts/9MV86-2pr4Y",
+    "finished_at": "2026-12-05T06:01:01+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47486593324"
   }
 }
