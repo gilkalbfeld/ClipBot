@@ -4,17 +4,17 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 341,
-    "videos": 69,
+    "views": 342,
+    "videos": 72,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
-    "caseoh_": {
-      "videos": 8,
+    "ishowspeed": {
+      "videos": 14,
       "avg_views": 0
     },
-    "ishowspeed": {
-      "videos": 11,
+    "caseoh_": {
+      "videos": 8,
       "avg_views": 0
     },
     "Aryssa614": {
@@ -107,36 +107,48 @@
     }
   },
   "by_hashtag": {
+    "#gaming": {
+      "videos": 69,
+      "avg_views": 0
+    },
+    "#gta6": {
+      "videos": 72,
+      "avg_views": 5
+    },
+    "#gta6funnymoments": {
+      "videos": 69,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 72,
+      "avg_views": 5
+    },
+    "#ishowspeed": {
+      "videos": 12,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 72,
+      "avg_views": 5
+    },
+    "#showerscene": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#speed": {
+      "videos": 17,
+      "avg_views": 0
+    },
+    "#gta6funny": {
+      "videos": 10,
+      "avg_views": 0
+    },
     "#caseoh": {
       "videos": 11,
       "avg_views": 1
     },
     "#caseohgta6": {
       "videos": 6,
-      "avg_views": 0
-    },
-    "#gaming": {
-      "videos": 66,
-      "avg_views": 0
-    },
-    "#gta6": {
-      "videos": 69,
-      "avg_views": 5
-    },
-    "#gta6funnymoments": {
-      "videos": 66,
-      "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 69,
-      "avg_views": 5
-    },
-    "#shorts": {
-      "videos": 69,
-      "avg_views": 5
-    },
-    "#speed": {
-      "videos": 14,
       "avg_views": 0
     },
     "#speedgta6": {
@@ -151,17 +163,9 @@
       "videos": 3,
       "avg_views": 0
     },
-    "#ishowspeed": {
-      "videos": 9,
-      "avg_views": 0
-    },
     "#gta6gameplay": {
       "videos": 3,
       "avg_views": 0
-    },
-    "#gta6funny": {
-      "videos": 9,
-      "avg_views": 1
     },
     "#karen": {
       "videos": 1,
@@ -308,7 +312,7 @@
     "under_20s": {
       "videos": 9,
       "max": 20,
-      "avg_pct_watched": 63.6,
+      "avg_pct_watched": 60.3,
       "avg_views": 1
     },
     "20-30s": {
@@ -320,7 +324,7 @@
     "30-40s": {
       "videos": 7,
       "max": 40,
-      "avg_pct_watched": 8.2,
+      "avg_pct_watched": 11.4,
       "avg_views": 1
     },
     "40s+": {
@@ -330,5 +334,5 @@
       "avg_views": 39
     }
   },
-  "date": "2026-12-05"
+  "date": "2026-12-06"
 }
