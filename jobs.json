@@ -776,5 +776,12 @@
     "message": "Posted “Why did Speed scream 'I need a wake up' like that? 🚿” → https://youtube.com/shorts/wS-Ow0qB-bU",
     "finished_at": "2026-12-06T02:07:39+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47596490086"
+  },
+  "autopost_47605496563": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-06T03:54:18+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47605496563"
   }
 }
