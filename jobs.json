@@ -783,5 +783,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-06T03:54:18+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47605496563"
+  },
+  "autopost_47613898701": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-06T05:37:25+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47613898701"
   }
 }
