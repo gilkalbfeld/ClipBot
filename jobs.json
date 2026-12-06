@@ -804,5 +804,12 @@
     "message": "Posted “Speed yells 'Aku sekarang mandi' in GTA 6 🛁” → https://youtube.com/shorts/zKZskKHUFGU",
     "finished_at": "2026-12-06T14:20:32+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47660141499"
+  },
+  "autopost_47676969454": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-06T17:06:24+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47676969454"
   }
 }
