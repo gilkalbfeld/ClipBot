@@ -769,5 +769,12 @@
     "message": "Posted “Why did Speed jump off that bridge? 🌉” → https://youtube.com/shorts/P5IBOiJ2RGI",
     "finished_at": "2026-12-05T23:10:29+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47580869059"
+  },
+  "autopost_47596490086": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did Speed scream 'I need a wake up' like that? 🚿” → https://youtube.com/shorts/wS-Ow0qB-bU",
+    "finished_at": "2026-12-06T02:07:39+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47596490086"
   }
 }
