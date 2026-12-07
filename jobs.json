@@ -853,5 +853,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-07T11:26:14+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47809927026"
+  },
+  "autopost_47838608939": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “CaseOh Loses His Mind During This GTA 6 Heist 💀” → https://youtube.com/shorts/OlfYJ_wpFnE",
+    "finished_at": "2026-12-07T14:11:20+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47838608939"
   }
 }
