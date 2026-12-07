@@ -846,5 +846,12 @@
     "message": "Posted “Why did CaseOh scream for Jason to get him out of that? 😱” → https://youtube.com/shorts/ZTW3upyZ1-s",
     "finished_at": "2026-12-07T05:10:04+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47754130290"
+  },
+  "autopost_47809927026": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-07T11:26:14+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47809927026"
   }
 }
