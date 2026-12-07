@@ -4,18 +4,18 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 343,
-    "videos": 74,
+    "views": 349,
+    "videos": 78,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "caseoh_": {
+      "videos": 13,
+      "avg_views": 0
+    },
     "ishowspeed": {
       "videos": 15,
       "avg_views": 0
-    },
-    "caseoh_": {
-      "videos": 9,
-      "avg_views": 1
     },
     "Aryssa614": {
       "videos": 3,
@@ -35,7 +35,7 @@
     },
     "saber2080": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "kaicenat": {
       "videos": 7,
@@ -55,7 +55,7 @@
     },
     "moosetaffy": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 1
     },
     "lacy": {
       "videos": 5,
@@ -107,25 +107,33 @@
     }
   },
   "by_hashtag": {
-    "#gaming": {
-      "videos": 71,
+    "#caseoh": {
+      "videos": 16,
       "avg_views": 1
+    },
+    "#caseohgta6": {
+      "videos": 8,
+      "avg_views": 0
+    },
+    "#gaming": {
+      "videos": 75,
+      "avg_views": 0
     },
     "#gta6": {
-      "videos": 74,
-      "avg_views": 5
+      "videos": 78,
+      "avg_views": 4
     },
     "#gta6funnymoments": {
-      "videos": 71,
-      "avg_views": 1
+      "videos": 75,
+      "avg_views": 0
     },
     "#gtavi": {
-      "videos": 74,
-      "avg_views": 5
+      "videos": 78,
+      "avg_views": 4
     },
     "#shorts": {
-      "videos": 74,
-      "avg_views": 5
+      "videos": 78,
+      "avg_views": 4
     },
     "#speed": {
       "videos": 18,
@@ -134,10 +142,6 @@
     "#speedgta6": {
       "videos": 4,
       "avg_views": 0
-    },
-    "#caseoh": {
-      "videos": 12,
-      "avg_views": 1
     },
     "#ishowspeed": {
       "videos": 12,
@@ -150,10 +154,6 @@
     "#gta6funny": {
       "videos": 10,
       "avg_views": 0
-    },
-    "#caseohgta6": {
-      "videos": 6,
-      "avg_views": 1
     },
     "#gtaiv": {
       "videos": 1,
@@ -201,7 +201,7 @@
     },
     "#saber2080": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#kaicenat": {
       "videos": 8,
@@ -229,11 +229,11 @@
     },
     "#funnystreamer": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 1
     },
     "#moosetaffy": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 1
     },
     "#drbill": {
       "videos": 1,
@@ -325,7 +325,7 @@
       "videos": 7,
       "max": 40,
       "avg_pct_watched": 11.4,
-      "avg_views": 1
+      "avg_views": 0
     },
     "40s+": {
       "videos": 8,
@@ -334,5 +334,5 @@
       "avg_views": 39
     }
   },
-  "date": "2026-12-06"
+  "date": "2026-12-07"
 }
