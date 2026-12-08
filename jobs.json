@@ -881,5 +881,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-07T23:08:41+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47941212484"
+  },
+  "autopost_47968305034": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “zoreee asks the cow, Am I speaking your language? 🐄” → https://youtube.com/shorts/dZyu95NFvbE",
+    "finished_at": "2026-12-08T02:09:33+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/47968305034"
   }
 }
