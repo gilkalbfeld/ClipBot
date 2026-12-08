@@ -916,5 +916,12 @@
     "message": "Posted “Kai Cenat yelling \"I miss my room\" after getting slammed 💀” → https://youtube.com/shorts/HKbdJNfyTII",
     "finished_at": "2026-12-08T16:36:29+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48107710074"
+  },
+  "autopost_48150211841": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Wait is that actually Ron in the game, Joe Bartolozzi? 🤨” → https://youtube.com/shorts/lRERJSu8nog",
+    "finished_at": "2026-12-08T20:09:23+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48150211841"
   }
 }
