@@ -909,5 +909,12 @@
     "message": "Posted “When family-friendly streamers play GTA 6 with ohnePixel 💀” → https://youtube.com/shorts/5DiNTNI6UVE",
     "finished_at": "2026-12-08T14:06:25+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48077306514"
+  },
+  "autopost_48107710074": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Kai Cenat yelling \"I miss my room\" after getting slammed 💀” → https://youtube.com/shorts/HKbdJNfyTII",
+    "finished_at": "2026-12-08T16:36:29+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48107710074"
   }
 }
