@@ -4,13 +4,17 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 349,
-    "videos": 78,
+    "views": 351,
+    "videos": 81,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "ZoReee": {
+      "videos": 2,
+      "avg_views": 0
+    },
     "caseoh_": {
-      "videos": 13,
+      "videos": 15,
       "avg_views": 0
     },
     "ishowspeed": {
@@ -89,10 +93,6 @@
       "videos": 1,
       "avg_views": 0
     },
-    "ZoReee": {
-      "videos": 1,
-      "avg_views": 0
-    },
     "WoolieVersus": {
       "videos": 1,
       "avg_views": 0
@@ -107,33 +107,41 @@
     }
   },
   "by_hashtag": {
+    "#gaming": {
+      "videos": 78,
+      "avg_views": 0
+    },
+    "#gta6": {
+      "videos": 81,
+      "avg_views": 4
+    },
+    "#gta6funnymoments": {
+      "videos": 78,
+      "avg_views": 0
+    },
+    "#gtavfunnymoments": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 81,
+      "avg_views": 4
+    },
+    "#shorts": {
+      "videos": 81,
+      "avg_views": 4
+    },
+    "#zoreee": {
+      "videos": 2,
+      "avg_views": 0
+    },
     "#caseoh": {
-      "videos": 16,
+      "videos": 18,
       "avg_views": 1
     },
     "#caseohgta6": {
       "videos": 8,
       "avg_views": 0
-    },
-    "#gaming": {
-      "videos": 75,
-      "avg_views": 0
-    },
-    "#gta6": {
-      "videos": 78,
-      "avg_views": 4
-    },
-    "#gta6funnymoments": {
-      "videos": 75,
-      "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 78,
-      "avg_views": 4
-    },
-    "#shorts": {
-      "videos": 78,
-      "avg_views": 4
     },
     "#speed": {
       "videos": 18,
@@ -287,10 +295,6 @@
       "videos": 1,
       "avg_views": 0
     },
-    "#zoreee": {
-      "videos": 1,
-      "avg_views": 0
-    },
     "#glitch": {
       "videos": 1,
       "avg_views": 0
@@ -316,23 +320,23 @@
       "avg_views": 1
     },
     "20-30s": {
-      "videos": 11,
+      "videos": 16,
       "max": 30,
-      "avg_pct_watched": 20.4,
+      "avg_pct_watched": 14.0,
       "avg_views": 1
     },
     "30-40s": {
-      "videos": 7,
+      "videos": 12,
       "max": 40,
-      "avg_pct_watched": 11.4,
+      "avg_pct_watched": 6.6,
       "avg_views": 0
     },
     "40s+": {
-      "videos": 8,
+      "videos": 10,
       "max": 999,
-      "avg_pct_watched": 23.8,
-      "avg_views": 39
+      "avg_pct_watched": 16.7,
+      "avg_views": 32
     }
   },
-  "date": "2026-12-07"
+  "date": "2026-12-08"
 }
