@@ -937,5 +937,12 @@
     "message": "Posted “Lilypichu almost pissed herself playing GTA 6 💀” → https://youtube.com/shorts/MCmEOcdEmVY",
     "finished_at": "2026-12-09T02:10:22+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48210754696"
+  },
+  "autopost_48213755241": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-09T02:32:12+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48213755241"
   }
 }
