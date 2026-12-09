@@ -979,5 +979,12 @@
     "message": "Posted “DansGaming discovers cursed dolls 💀” → https://youtube.com/shorts/alI_sXBoLO8",
     "finished_at": "2026-12-09T20:37:04+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48399503248"
+  },
+  "autopost_48427101068": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-09T23:07:12+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48427101068"
   }
 }
