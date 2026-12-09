@@ -161,5 +161,10 @@
     "status": "library",
     "reason": "Not YouTube-safe: The original title contains a racial slur.",
     "at": "2026-12-09T05:10:32+00:00"
+  },
+  "kaicenat_20261203_152642": {
+    "status": "library",
+    "reason": "Not YouTube-safe: Contains a racial slur (n-word) in the transcript, which is explicitly prohibited.",
+    "at": "2026-12-09T14:10:53+00:00"
   }
 }
