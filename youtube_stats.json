@@ -4,11 +4,15 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 352,
-    "videos": 86,
+    "views": 353,
+    "videos": 88,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "lilypichu": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "Joe_Bartolozzi": {
       "videos": 1,
       "avg_views": 0
@@ -124,20 +128,36 @@
   },
   "by_hashtag": {
     "#gaming": {
-      "videos": 83,
+      "videos": 85,
       "avg_views": 0
     },
     "#gta6": {
-      "videos": 86,
+      "videos": 88,
       "avg_views": 4
     },
     "#gta6funnymoments": {
-      "videos": 83,
+      "videos": 85,
       "avg_views": 0
     },
     "#gtavi": {
-      "videos": 86,
+      "videos": 88,
       "avg_views": 4
+    },
+    "#shorts": {
+      "videos": 88,
+      "avg_views": 4
+    },
+    "#stableronaldo": {
+      "videos": 4,
+      "avg_views": 0
+    },
+    "#gta6stream": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#lilypichu": {
+      "videos": 1,
+      "avg_views": 0
     },
     "#joe_bartolozzi": {
       "videos": 1,
@@ -146,14 +166,6 @@
     "#joebartolozzi": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 86,
-      "avg_views": 4
-    },
-    "#stableronaldo": {
-      "videos": 3,
-      "avg_views": 1
     },
     "#gtav": {
       "videos": 4,
@@ -350,28 +362,28 @@
   },
   "by_length": {
     "under_20s": {
-      "videos": 10,
+      "videos": 9,
       "max": 20,
-      "avg_pct_watched": 54.2,
+      "avg_pct_watched": 60.3,
       "avg_views": 1
     },
     "20-30s": {
-      "videos": 12,
+      "videos": 11,
       "max": 30,
-      "avg_pct_watched": 19.1,
+      "avg_pct_watched": 20.8,
       "avg_views": 1
     },
     "30-40s": {
-      "videos": 10,
+      "videos": 7,
       "max": 40,
-      "avg_pct_watched": 7.9,
+      "avg_pct_watched": 11.4,
       "avg_views": 0
     },
     "40s+": {
-      "videos": 10,
+      "videos": 9,
       "max": 999,
-      "avg_pct_watched": 18.3,
-      "avg_views": 32
+      "avg_pct_watched": 20.3,
+      "avg_views": 36
     }
   },
   "date": "2026-12-09"
