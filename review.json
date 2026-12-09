@@ -166,5 +166,10 @@
     "status": "library",
     "reason": "Not YouTube-safe: Contains a racial slur (n-word) in the transcript, which is explicitly prohibited.",
     "at": "2026-12-09T14:10:53+00:00"
+  },
+  "joe_bartolozzi_20261127_214637": {
+    "status": "library",
+    "reason": "Not YouTube-safe: in-game strip club with sexual focus and dialogue",
+    "at": "2026-12-09T18:52:50+00:00"
   }
 }
