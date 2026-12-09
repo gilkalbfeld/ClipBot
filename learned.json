@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T23:47:52+00:00",
+  "updated": "2026-12-09T02:17:57+00:00",
   "ratings": 105,
   "streamer_weight": {
-    "lacy": 0.45,
+    "lacy": 0.36,
     "jynxzi": 3,
     "xqc": 0.3,
-    "kaicenat": 0.45,
-    "caseoh_": 0.28,
+    "kaicenat": 0.36,
+    "caseoh_": 0.68,
     "ishowspeed": 0.38,
-    "Aryssa614": 1.5
+    "Aryssa614": 1.2
   },
   "spike_mult": {
     "lacy": 1.3,
@@ -38,12 +38,7 @@
     "caseoh_: lots of \ud83d\udc4e \u2014 only clipping their biggest chat explosions now",
     "'bars' layout gets the most \ud83d\udc4d \u2014 using it more",
     "1 comment(s) about commercial breaks \u2014 ads are now skipped when recording Twitch",
-    "caseoh_'s videos get fewer views on YouTube \u2014 lower priority",
     "ishowspeed's videos get fewer views on YouTube \u2014 lower priority",
-    "Aryssa614's videos get 1.5x your average views on YouTube \u2014 prioritising them",
-    "kaicenat's videos get 1.5x your average views on YouTube \u2014 prioritising them",
-    "lacy's videos get 1.5x your average views on YouTube \u2014 prioritising them",
-    "jynxzi's videos get 1.5x your average views on YouTube \u2014 prioritising them",
     "Shorts up to 50s hold viewers best on your channel \u2014 cutting clips to that",
     "You told me: min_ai_score = 9"
   ],
