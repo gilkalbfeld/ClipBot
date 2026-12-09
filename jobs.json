@@ -930,5 +930,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-08T23:09:20+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48183672276"
+  },
+  "autopost_48210754696": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Lilypichu almost pissed herself playing GTA 6 💀” → https://youtube.com/shorts/MCmEOcdEmVY",
+    "finished_at": "2026-12-09T02:10:22+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48210754696"
   }
 }
