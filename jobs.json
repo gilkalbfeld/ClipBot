@@ -972,5 +972,12 @@
     "message": "Posted “Speed saw a bleeding shark attack in GTA 6 🦈” → https://youtube.com/shorts/PL0TX8xlelo",
     "finished_at": "2026-12-09T18:52:55+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48378942986"
+  },
+  "autopost_48399503248": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “DansGaming discovers cursed dolls 💀” → https://youtube.com/shorts/alI_sXBoLO8",
+    "finished_at": "2026-12-09T20:37:04+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48399503248"
   }
 }
