@@ -944,5 +944,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-09T02:32:12+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48213755241"
+  },
+  "autopost_48233861649": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Stableronaldo roleplays a wild GTA 6 moment 💀” → https://youtube.com/shorts/V0q18WRluLk",
+    "finished_at": "2026-12-09T05:10:38+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48233861649"
   }
 }
