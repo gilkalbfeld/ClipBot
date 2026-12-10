@@ -993,5 +993,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-10T02:07:55+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48453886446"
+  },
+  "autopost_48477060768": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Kai Cenat reacts to Jason's awkward morning routine 🔥” → https://youtube.com/shorts/MqoIW4bGhV0",
+    "finished_at": "2026-12-10T05:08:13+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48477060768"
   }
 }
