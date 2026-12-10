@@ -1021,5 +1021,12 @@
     "message": "Posted “Speed told the NPC Don't cry 💀” → https://youtube.com/shorts/XAtKcrR_IEg",
     "finished_at": "2026-12-10T17:06:36+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48600717654"
+  },
+  "autopost_48636020923": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “CaseOh said it couldn't be worse than the last stop 💀” → https://youtube.com/shorts/574sf5NtZeU",
+    "finished_at": "2026-12-10T20:07:29+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48636020923"
   }
 }
