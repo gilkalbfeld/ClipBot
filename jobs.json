@@ -1000,5 +1000,12 @@
     "message": "Posted “Kai Cenat reacts to Jason's awkward morning routine 🔥” → https://youtube.com/shorts/MqoIW4bGhV0",
     "finished_at": "2026-12-10T05:08:13+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48477060768"
+  },
+  "autopost_48508218115": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Jynxzi reacts to a rabid animal in GTA 6 💀” → https://youtube.com/shorts/61Y6I3mdTgY",
+    "finished_at": "2026-12-10T08:49:50+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48508218115"
   }
 }
