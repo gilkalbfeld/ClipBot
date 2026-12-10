@@ -1028,5 +1028,12 @@
     "message": "Posted “CaseOh said it couldn't be worse than the last stop 💀” → https://youtube.com/shorts/574sf5NtZeU",
     "finished_at": "2026-12-10T20:07:29+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48636020923"
+  },
+  "autopost_48669165500": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Speed yells at Bonnie and Clyde to dive together 💀” → https://youtube.com/shorts/DHutf_L62Ks",
+    "finished_at": "2026-12-10T23:08:00+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48669165500"
   }
 }
