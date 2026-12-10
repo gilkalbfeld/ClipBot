@@ -1007,5 +1007,12 @@
     "message": "Posted “Jynxzi reacts to a rabid animal in GTA 6 💀” → https://youtube.com/shorts/61Y6I3mdTgY",
     "finished_at": "2026-12-10T08:49:50+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48508218115"
+  },
+  "autopost_48564497444": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-10T14:11:09+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48564497444"
   }
 }
