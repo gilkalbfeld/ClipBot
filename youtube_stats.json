@@ -5,16 +5,16 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 353,
-    "videos": 92,
+    "videos": 94,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
-    "ishowspeed": {
-      "videos": 16,
+    "jynxzi": {
+      "videos": 5,
       "avg_views": 0
     },
-    "jynxzi": {
-      "videos": 4,
+    "ishowspeed": {
+      "videos": 16,
       "avg_views": 0
     },
     "kaicenat": {
@@ -127,33 +127,49 @@
     }
   },
   "by_hashtag": {
+    "#gaming": {
+      "videos": 91,
+      "avg_views": 0
+    },
+    "#gta6": {
+      "videos": 94,
+      "avg_views": 4
+    },
+    "#gta6funnymoments": {
+      "videos": 91,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 94,
+      "avg_views": 4
+    },
+    "#jynxzi": {
+      "videos": 7,
+      "avg_views": 43
+    },
+    "#jynxzifunny": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 94,
+      "avg_views": 4
+    },
+    "#kaicenat": {
+      "videos": 11,
+      "avg_views": 1
+    },
+    "#luciaandjason": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "#dansgaming": {
       "videos": 1,
       "avg_views": 0
     },
-    "#gaming": {
-      "videos": 89,
-      "avg_views": 0
-    },
-    "#gta6": {
-      "videos": 92,
-      "avg_views": 4
-    },
     "#gta6funny": {
       "videos": 11,
       "avg_views": 1
-    },
-    "#gta6funnymoments": {
-      "videos": 89,
-      "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 92,
-      "avg_views": 4
-    },
-    "#shorts": {
-      "videos": 92,
-      "avg_views": 4
     },
     "#ishowspeed": {
       "videos": 13,
@@ -163,17 +179,9 @@
       "videos": 19,
       "avg_views": 0
     },
-    "#jynxzi": {
-      "videos": 6,
-      "avg_views": 50
-    },
     "#annabelle": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#kaicenat": {
-      "videos": 10,
-      "avg_views": 1
     },
     "#stableronaldo": {
       "videos": 4,
