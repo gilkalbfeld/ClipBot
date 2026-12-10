@@ -1014,5 +1014,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-10T14:11:09+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48564497444"
+  },
+  "autopost_48600717654": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Speed told the NPC Don't cry 💀” → https://youtube.com/shorts/XAtKcrR_IEg",
+    "finished_at": "2026-12-10T17:06:36+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/48600717654"
   }
 }
