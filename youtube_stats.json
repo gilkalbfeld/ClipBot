@@ -5,17 +5,17 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 354,
-    "videos": 98,
+    "videos": 99,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "caseoh_": {
+      "videos": 17,
+      "avg_views": 1
+    },
     "ishowspeed": {
       "videos": 18,
       "avg_views": 0
-    },
-    "caseoh_": {
-      "videos": 16,
-      "avg_views": 1
     },
     "jynxzi": {
       "videos": 5,
@@ -127,24 +127,28 @@
     }
   },
   "by_hashtag": {
+    "#caseoh": {
+      "videos": 20,
+      "avg_views": 1
+    },
     "#gaming": {
-      "videos": 95,
+      "videos": 96,
       "avg_views": 0
     },
     "#gta6": {
-      "videos": 98,
+      "videos": 99,
       "avg_views": 4
     },
     "#gta6funnymoments": {
-      "videos": 95,
+      "videos": 96,
       "avg_views": 0
     },
     "#gtavi": {
-      "videos": 98,
+      "videos": 99,
       "avg_views": 4
     },
     "#shorts": {
-      "videos": 98,
+      "videos": 99,
       "avg_views": 4
     },
     "#speed": {
@@ -154,10 +158,6 @@
     "#speedgta6": {
       "videos": 7,
       "avg_views": 0
-    },
-    "#caseoh": {
-      "videos": 19,
-      "avg_views": 1
     },
     "#caseohgta6": {
       "videos": 9,
