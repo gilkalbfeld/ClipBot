@@ -4,7 +4,7 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 354,
+    "views": 357,
     "videos": 99,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
@@ -193,7 +193,7 @@
     },
     "#annabelle": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 0
     },
     "#stableronaldo": {
       "videos": 4,
@@ -378,9 +378,9 @@
   },
   "by_length": {
     "under_20s": {
-      "videos": 11,
+      "videos": 10,
       "max": 20,
-      "avg_pct_watched": 49.3,
+      "avg_pct_watched": 68.0,
       "avg_views": 1
     },
     "20-30s": {
@@ -390,17 +390,17 @@
       "avg_views": 2
     },
     "30-40s": {
-      "videos": 10,
+      "videos": 7,
       "max": 40,
-      "avg_pct_watched": 7.9,
+      "avg_pct_watched": 11.4,
       "avg_views": 0
     },
     "40s+": {
-      "videos": 10,
+      "videos": 11,
       "max": 999,
-      "avg_pct_watched": 18.3,
-      "avg_views": 32
+      "avg_pct_watched": 16.6,
+      "avg_views": 29
     }
   },
-  "date": "2026-12-11"
+  "date": "2026-12-12"
 }
