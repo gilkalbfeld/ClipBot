@@ -133,7 +133,7 @@
     },
     "#gaming": {
       "videos": 96,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#gta6": {
       "videos": 99,
@@ -141,7 +141,7 @@
     },
     "#gta6funnymoments": {
       "videos": 96,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#gtavi": {
       "videos": 99,
@@ -161,7 +161,7 @@
     },
     "#caseohgta6": {
       "videos": 9,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#jynxzi": {
       "videos": 7,
@@ -390,9 +390,9 @@
       "avg_views": 2
     },
     "30-40s": {
-      "videos": 7,
+      "videos": 8,
       "max": 40,
-      "avg_pct_watched": 11.4,
+      "avg_pct_watched": 14.0,
       "avg_views": 0
     },
     "40s+": {
@@ -402,5 +402,5 @@
       "avg_views": 29
     }
   },
-  "date": "2026-12-13"
+  "date": "2026-12-14"
 }
