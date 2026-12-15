@@ -4,7 +4,7 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 356,
+    "views": 358,
     "videos": 99,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
@@ -133,7 +133,7 @@
     },
     "#gaming": {
       "videos": 96,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#gta6": {
       "videos": 99,
@@ -141,7 +141,7 @@
     },
     "#gta6funnymoments": {
       "videos": 96,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#gtavi": {
       "videos": 99,
@@ -193,7 +193,7 @@
     },
     "#annabelle": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 0
     },
     "#stableronaldo": {
       "videos": 4,
@@ -384,9 +384,9 @@
       "avg_views": 1
     },
     "20-30s": {
-      "videos": 12,
+      "videos": 11,
       "max": 30,
-      "avg_pct_watched": 47.1,
+      "avg_pct_watched": 36.9,
       "avg_views": 2
     },
     "30-40s": {
@@ -398,9 +398,9 @@
     "40s+": {
       "videos": 11,
       "max": 999,
-      "avg_pct_watched": 17.6,
+      "avg_pct_watched": 16.6,
       "avg_views": 29
     }
   },
-  "date": "2026-12-14"
+  "date": "2026-12-15"
 }
