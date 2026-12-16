@@ -4,7 +4,7 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 359,
+    "views": 369,
     "videos": 97,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
@@ -157,7 +157,7 @@
     },
     "#speedgta6": {
       "videos": 7,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#caseohgta6": {
       "videos": 9,
@@ -382,7 +382,7 @@
     "20-30s": {
       "videos": 12,
       "max": 30,
-      "avg_pct_watched": 33.8,
+      "avg_pct_watched": 36.2,
       "avg_views": 2
     },
     "30-40s": {
