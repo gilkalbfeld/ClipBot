@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T06:07:10+00:00",
+  "updated": "2026-12-16T07:52:39+00:00",
   "ratings": 105,
   "streamer_weight": {
-    "lacy": 0.36,
+    "lacy": 0.3,
     "jynxzi": 3,
     "xqc": 0.3,
-    "kaicenat": 0.36,
-    "caseoh_": 0.68,
+    "kaicenat": 0.3,
+    "caseoh_": 0.57,
     "ishowspeed": 0.38,
     "Aryssa614": 2.0
   },
@@ -39,7 +39,6 @@
     "'bars' layout gets the most \ud83d\udc4d \u2014 using it more",
     "1 comment(s) about commercial breaks \u2014 ads are now skipped when recording Twitch",
     "ishowspeed's videos get fewer views on YouTube \u2014 lower priority",
-    "jynxzi's videos get fewer views on YouTube \u2014 lower priority",
     "Aryssa614's videos get 2.0x your average views on YouTube \u2014 prioritising them",
     "Shorts up to 50s hold viewers best on your channel \u2014 cutting clips to that",
     "You told me: min_ai_score = 9"
