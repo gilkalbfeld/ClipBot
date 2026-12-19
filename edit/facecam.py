@@ -12,14 +12,19 @@ _cache = {}
 
 
 def find_cam(video, samples=10):
-    """Returns (x, y, w, h) of the facecam area in the source video, or None."""
+    """Returns (x, y, w, h) of the facecam area in the source video, or None. Never crashes a render."""
     if video in _cache:
         return _cache[video]
     _cache[video] = None
     try:
-        import cv2
-    except ImportError:
+        return _find_cam(video, samples)
+    except Exception as e:   # a broken OpenCV install etc. must never stop a clip from being made
+        print("  facecam check skipped:", str(e)[:120])
         return None
+
+
+def _find_cam(video, samples):
+    import cv2
     cap = cv2.VideoCapture(video)
     n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
     W, H = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH) or 0), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT) or 0)
