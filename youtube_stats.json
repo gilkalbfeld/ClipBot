@@ -5,10 +5,18 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 366,
-    "videos": 98,
+    "videos": 100,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "shylily": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "wayneradiotv": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "caseoh_": {
       "videos": 17,
       "avg_views": 1
@@ -128,24 +136,36 @@
   },
   "by_hashtag": {
     "#gaming": {
-      "videos": 95,
+      "videos": 97,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 98,
+      "videos": 100,
       "avg_views": 4
     },
     "#gta6funnymoments": {
-      "videos": 95,
+      "videos": 97,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 98,
+      "videos": 100,
       "avg_views": 4
     },
     "#shorts": {
-      "videos": 98,
+      "videos": 100,
       "avg_views": 4
+    },
+    "#shylily": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#gtav": {
+      "videos": 5,
+      "avg_views": 0
+    },
+    "#wayneradiotv": {
+      "videos": 1,
+      "avg_views": 0
     },
     "#vei": {
       "videos": 1,
@@ -214,10 +234,6 @@
     "#stableronaldo": {
       "videos": 3,
       "avg_views": 1
-    },
-    "#gtav": {
-      "videos": 4,
-      "avg_views": 0
     },
     "#nickeh30": {
       "videos": 1,
