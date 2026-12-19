@@ -11,7 +11,7 @@ on:
         default: ""
       query:
         description: "What clips to find (or paste links)"
-        required: true
+        default: ""
       count:
         description: "How many"
         default: "5"

@@ -105,9 +105,13 @@ def twitch_live(names):
         params=[("user_login", n) for n in names],
         timeout=20,
     )
+    if r.status_code != 200:
+        raise RuntimeError(f"Twitch said {r.status_code}: {r.text[:150]}")
     out = {}
     for s in r.json().get("data", []):
         out[s["user_login"].lower()] = (s["title"], s.get("game_name", ""))
+    if out:
+        log("on Twitch now:", ", ".join(f"{k} ({v[1]})" for k, v in out.items()))
     return out
 
 
