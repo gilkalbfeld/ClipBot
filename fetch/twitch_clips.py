@@ -80,6 +80,14 @@ def fetch_clips(params, headers):
     return clips
 
 
+ANY_GAME_WORDS = ("drake", "drizzy")   # clips mentioning these are kept even when it's not GTA
+
+
+def any_game_ok(c):
+    t = (c.get("title") or "").lower()
+    return any(w in t for w in ANY_GAME_WORDS)
+
+
 def keep(c):
     return (
         streamer_weight(c["broadcaster_name"]) > 0
@@ -127,7 +135,7 @@ def get_clips(days=3, limit=50):
         for c in fetch_clips({"broadcaster_id": uid, "started_at": since}, headers):
             if not keep(c):
                 continue
-            if FAMOUS_ANY_GAME or c["game_id"] in game_ids:
+            if FAMOUS_ANY_GAME or c["game_id"] in game_ids or any_game_ok(c):
                 found[c["id"]] = c
 
     clips = [add_score(c) for c in found.values()]

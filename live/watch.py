@@ -398,11 +398,22 @@ def ran_recently(workflow, minutes=100):
     return (datetime.now(timezone.utc) - started).total_seconds() < minutes * 60
 
 
+# daily hunts with a set request (UTC hour -> what to find)
+DAILY_FINDS = {20: ("Drake on a streamer's stream: funny, hype or wild Drake moments (no gambling)", "3")}
+finds_done = set()
+
+
 def conductor():
     if not RELEASE_TAG:   # only when running on GitHub
         return
     while time.time() < stop_at:
         now = datetime.now(timezone.utc)
+        for hour, (query, count) in DAILY_FINDS.items():
+            key = (now.date(), hour)
+            if now.hour == hour and key not in finds_done:
+                finds_done.add(key)
+                log(f"⏰ daily find: {query[:40]}")
+                subprocess.run(["gh", "workflow", "run", "find.yml", "-f", f"query={query}", "-f", f"count={count}"])
         for wf, hours in SCHEDULE.items():
             if now.hour in hours and now.minute >= 5 and not ran_recently(wf):
                 log(f"⏰ starting {wf}")
@@ -446,7 +457,8 @@ def main():
             try:
                 if s["platform"] == "twitch" and s["name"] in tw:
                     title, game = tw[s["name"]]
-                    if TWITCH_GTA_ONLY and "grand theft auto" not in game.lower():
+                    drake = any(w in title.lower() for w in ("drake", "drizzy"))   # Drake on stream: any game
+                    if TWITCH_GTA_ONLY and "grand theft auto" not in game.lower() and not drake:
                         continue
                     start(s["name"], "twitch", f"https://www.twitch.tv/{s['name']}", title)
                 elif s["platform"] == "youtube":
