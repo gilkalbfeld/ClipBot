@@ -26,14 +26,16 @@ def gh(*args, **kw):
 
 
 def find_clip(cid, d):
-    for tag in ["live-clips", "clips"]:
+    from tools.storage import tags
+    all_tags = tags()
+    for tag in all_tags:
         r = subprocess.run(["gh", "release", "download", tag, "-p", f"{cid}.json", "-D", d, "--clobber"],
                            capture_output=True)
         if r.returncode == 0:
             with open(os.path.join(d, f"{cid}.json")) as f:
                 return tag, json.load(f)
     # early clips have no info file — rebuild the basics from the clip's name
-    for tag in ["live-clips", "clips"]:
+    for tag in all_tags:
         names = gh("release", "view", tag, "--json", "assets", "-q", ".assets[].name").split()
         m = re.match(r"(.+)_\d{8}_\d{6}$", cid)
         if f"{cid}_vertical.mp4" in names and m:

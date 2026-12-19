@@ -26,7 +26,8 @@ def whisper():
         _whisper.append(WhisperModel("base", device="cpu", compute_type="int8"))
     return _whisper[0]
 
-TAGS = ["live-clips", "clips"]
+from tools.storage import tags as _tags  # noqa: E402
+TAGS = _tags()
 
 
 def assets(tag):

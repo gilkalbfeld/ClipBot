@@ -44,10 +44,22 @@ class GitHub:
                 return assets
             page += 1
 
+    def clip_releases(self):
+        """All clip storage releases (live-clips, live-clips-2, clips, clips-2, …) with their label."""
+        try:
+            tags = [r["tag_name"] for r in self.get("/releases", params={"per_page": 100}).json()]
+        except requests.HTTPError:
+            tags = list(RELEASES)
+        out = []
+        for prefix, label in RELEASES.items():
+            mine = [t for t in tags if re.fullmatch(re.escape(prefix) + r"(-\d+)?", t)]
+            out += [(t, label) for t in sorted(mine, key=lambda t: int(t.rsplit("-", 1)[1]) if t[-1].isdigit() else 1)]
+        return out
+
     def clips(self):
         """One record per clip, newest first."""
         clips = {}
-        for tag, source in RELEASES.items():
+        for tag, source in self.clip_releases():
             for a in self.release_assets(tag):
                 name = a["name"]
                 m = re.match(r"(.+?)(_vertical\.mp4|_post\.txt|_thumb\.jpg|\.json)$", name)

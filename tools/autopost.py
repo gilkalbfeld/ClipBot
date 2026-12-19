@@ -41,7 +41,7 @@ def save(path, data):
 def clips():
     out = []
     with tempfile.TemporaryDirectory() as d:
-        for tag in ["live-clips", "clips"]:
+        for tag in __import__("tools.storage", fromlist=["tags"]).tags():
             names = subprocess.run(["gh", "release", "view", tag, "--json", "assets", "-q", ".assets[].name"],
                                    capture_output=True, text=True).stdout.split()
             subprocess.run(["gh", "release", "download", tag, "-p", "*.json", "-D", d, "--clobber"],

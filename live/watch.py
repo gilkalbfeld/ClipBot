@@ -367,9 +367,12 @@ def renderer():
                             "-vf", "crop=iw:iw*3/4:0:(ih-iw*3/4)/2,scale=640:-2", "-q:v", "4", thumb])
             log(f"✅ clip ready: {out} | {title}")
             if RELEASE_TAG:
-                subprocess.run(["gh", "release", "upload", RELEASE_TAG, out, thumb,
-                                os.path.join(OUT_DIR, job["id"] + "_post.txt"),
-                                os.path.join(OUT_DIR, job["id"] + ".json"), "--clobber"])
+                from tools.storage import upload as store
+                try:
+                    store(RELEASE_TAG, [out, thumb, os.path.join(OUT_DIR, job["id"] + "_post.txt"),
+                                        os.path.join(OUT_DIR, job["id"] + ".json")])
+                except Exception as e:
+                    log("upload failed:", str(e)[:150])
                 if verdict and verdict.get("score", 0) >= BANGER:   # don't wait for the next slot
                     log(f"🔥 banger ({verdict['score']}/10) — posting it now")
                     subprocess.run(["gh", "workflow", "run", "autopost.yml"])

@@ -27,7 +27,7 @@ def norm(t):
 def clip_meta():
     meta = {}
     with tempfile.TemporaryDirectory() as d:
-        for tag in ["live-clips", "clips"]:
+        for tag in __import__("tools.storage", fromlist=["tags"]).tags():
             subprocess.run(["gh", "release", "download", tag, "-p", "*.json", "-D", d, "--clobber"],
                            capture_output=True)
         for f in glob.glob(os.path.join(d, "*.json")):

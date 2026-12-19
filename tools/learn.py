@@ -1,3 +1,6 @@
+import os as _os
+import sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 """
 Reads your 👍/👎 + comments (feedback.json) and turns them into settings the bot uses
 on its next run (learned.json). Run before each bot run:  python tools/learn.py
@@ -44,7 +47,7 @@ def clip_meta():
     """Layout/caption info for each clip, from the json files next to the videos."""
     meta = {}
     with tempfile.TemporaryDirectory() as d:
-        for tag in ["live-clips", "clips"]:
+        for tag in __import__("tools.storage", fromlist=["tags"]).tags():
             subprocess.run(["gh", "release", "download", tag, "-p", "*.json", "-D", d, "--clobber"],
                            capture_output=True)
         for f in glob.glob(os.path.join(d, "*.json")):

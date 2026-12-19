@@ -1,3 +1,6 @@
+import os as _os
+import sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 """
 Makes a thumbnail (_thumb.jpg) for every clip in the GitHub releases that doesn't have one.
 Runs in GitHub Actions (needs gh + ffmpeg). Usage: python tools/thumbs.py
@@ -7,7 +10,8 @@ import os
 import subprocess
 import tempfile
 
-TAGS = ["live-clips", "clips"]
+from tools.storage import tags as _tags  # noqa: E402
+TAGS = _tags()
 
 
 def make_thumb(video, out):
