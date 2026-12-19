@@ -5,7 +5,7 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 366,
-    "videos": 97,
+    "videos": 98,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
@@ -127,29 +127,33 @@
     }
   },
   "by_hashtag": {
-    "#caseoh": {
-      "videos": 20,
-      "avg_views": 1
-    },
     "#gaming": {
-      "videos": 94,
+      "videos": 95,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 97,
+      "videos": 98,
       "avg_views": 4
     },
     "#gta6funnymoments": {
-      "videos": 94,
+      "videos": 95,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 97,
+      "videos": 98,
       "avg_views": 4
     },
     "#shorts": {
-      "videos": 97,
+      "videos": 98,
       "avg_views": 4
+    },
+    "#vei": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#caseoh": {
+      "videos": 20,
+      "avg_views": 1
     },
     "#speed": {
       "videos": 22,
@@ -398,5 +402,5 @@
       "avg_views": 29
     }
   },
-  "date": "2026-12-18"
+  "date": "2026-12-19"
 }
