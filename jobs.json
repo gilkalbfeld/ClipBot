@@ -1497,5 +1497,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-20T05:10:39+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50584449828"
+  },
+  "autopost_50599055845": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “muvaellaivy fights for her little seat 🪑” → https://youtube.com/shorts/s9W1SFp15qk",
+    "finished_at": "2026-12-20T07:58:20+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50599055845"
   }
 }
