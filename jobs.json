@@ -1518,5 +1518,12 @@
     "message": "Posted “tminnzy yells it's me and you Lucia for life 🤞” → https://youtube.com/shorts/t88rU2hnXb4",
     "finished_at": "2026-12-20T17:08:48+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50654570619"
+  },
+  "autopost_50661872145": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-20T18:16:30+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50661872145"
   }
 }
