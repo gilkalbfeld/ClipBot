@@ -5,20 +5,20 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 366,
-    "videos": 104,
+    "videos": 106,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "tminnzy": {
+      "videos": 2,
+      "avg_views": 0
+    },
     "muvaellaivy": {
       "videos": 1,
       "avg_views": 0
     },
     "ishowspeed": {
       "videos": 19,
-      "avg_views": 0
-    },
-    "tminnzy": {
-      "videos": 1,
       "avg_views": 0
     },
     "kaicenat": {
@@ -144,32 +144,40 @@
   },
   "by_hashtag": {
     "#gaming": {
-      "videos": 101,
+      "videos": 103,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 104,
-      "avg_views": 4
+      "videos": 106,
+      "avg_views": 3
     },
     "#gta6funny": {
-      "videos": 12,
+      "videos": 14,
       "avg_views": 1
     },
     "#gta6funnymoments": {
-      "videos": 101,
+      "videos": 103,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 104,
-      "avg_views": 4
+      "videos": 106,
+      "avg_views": 3
+    },
+    "#shorts": {
+      "videos": 106,
+      "avg_views": 3
+    },
+    "#tminnzy": {
+      "videos": 4,
+      "avg_views": 0
+    },
+    "#jerma985": {
+      "videos": 1,
+      "avg_views": 0
     },
     "#muvaellaivy": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 104,
-      "avg_views": 4
     },
     "#ishowspeed": {
       "videos": 14,
@@ -177,10 +185,6 @@
     },
     "#speed": {
       "videos": 23,
-      "avg_views": 0
-    },
-    "#tminnzy": {
-      "videos": 3,
       "avg_views": 0
     },
     "#kaicenat": {
