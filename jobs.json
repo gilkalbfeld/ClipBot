@@ -1483,5 +1483,12 @@
     "message": "Posted “Speed said I'm gonna do it with you Jason 💀” → https://youtube.com/shorts/ro2Trzxn0wk",
     "finished_at": "2026-12-19T22:59:08+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50550828525"
+  },
+  "autopost_50567048956": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-20T01:51:21+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50567048956"
   }
 }
