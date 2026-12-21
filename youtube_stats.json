@@ -5,10 +5,22 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 366,
-    "videos": 106,
+    "videos": 110,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "fuslie": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "jerma985": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "nickeh30": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "tminnzy": {
       "videos": 2,
       "avg_views": 0
@@ -143,36 +155,56 @@
     }
   },
   "by_hashtag": {
+    "#fuslie": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "#gaming": {
-      "videos": 103,
+      "videos": 107,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 106,
+      "videos": 110,
       "avg_views": 3
     },
-    "#gta6funny": {
-      "videos": 14,
+    "#gta6funnymoments": {
+      "videos": 107,
       "avg_views": 1
     },
-    "#gta6funnymoments": {
-      "videos": 103,
-      "avg_views": 1
+    "#gtav": {
+      "videos": 6,
+      "avg_views": 0
     },
     "#gtavi": {
-      "videos": 106,
+      "videos": 110,
       "avg_views": 3
     },
     "#shorts": {
-      "videos": 106,
+      "videos": 110,
       "avg_views": 3
     },
-    "#tminnzy": {
-      "videos": 4,
+    "#jerma": {
+      "videos": 1,
       "avg_views": 0
     },
     "#jerma985": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#nickeh30": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#gta6funny": {
+      "videos": 15,
+      "avg_views": 1
+    },
+    "#t10nat": {
       "videos": 1,
+      "avg_views": 0
+    },
+    "#tminnzy": {
+      "videos": 4,
       "avg_views": 0
     },
     "#muvaellaivy": {
@@ -193,10 +225,6 @@
     },
     "#shylily": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "#gtav": {
-      "videos": 5,
       "avg_views": 0
     },
     "#wayneradiotv": {
@@ -254,10 +282,6 @@
     "#stableronaldo": {
       "videos": 3,
       "avg_views": 1
-    },
-    "#nickeh30": {
-      "videos": 1,
-      "avg_views": 0
     },
     "#ohnepixel": {
       "videos": 4,
@@ -434,5 +458,5 @@
       "avg_views": 29
     }
   },
-  "date": "2026-12-20"
+  "date": "2026-12-21"
 }
