@@ -5,19 +5,23 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 366,
-    "videos": 110,
+    "videos": 112,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "nickeh30": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "caseoh_": {
+      "videos": 18,
+      "avg_views": 1
+    },
     "fuslie": {
       "videos": 1,
       "avg_views": 0
     },
     "jerma985": {
-      "videos": 1,
-      "avg_views": 0
-    },
-    "nickeh30": {
       "videos": 1,
       "avg_views": 0
     },
@@ -44,10 +48,6 @@
     "wayneradiotv": {
       "videos": 1,
       "avg_views": 0
-    },
-    "caseoh_": {
-      "videos": 17,
-      "avg_views": 1
     },
     "jynxzi": {
       "videos": 5,
@@ -155,43 +155,51 @@
     }
   },
   "by_hashtag": {
+    "#gaming": {
+      "videos": 109,
+      "avg_views": 1
+    },
+    "#gta6": {
+      "videos": 112,
+      "avg_views": 3
+    },
+    "#gta6funnymoments": {
+      "videos": 109,
+      "avg_views": 1
+    },
+    "#gta6gameplay": {
+      "videos": 4,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 112,
+      "avg_views": 3
+    },
+    "#nickeh30": {
+      "videos": 3,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 112,
+      "avg_views": 3
+    },
+    "#caseoh": {
+      "videos": 21,
+      "avg_views": 1
+    },
     "#fuslie": {
       "videos": 1,
       "avg_views": 0
     },
-    "#gaming": {
-      "videos": 107,
-      "avg_views": 1
-    },
-    "#gta6": {
-      "videos": 110,
-      "avg_views": 3
-    },
-    "#gta6funnymoments": {
-      "videos": 107,
-      "avg_views": 1
-    },
     "#gtav": {
       "videos": 6,
       "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 110,
-      "avg_views": 3
-    },
-    "#shorts": {
-      "videos": 110,
-      "avg_views": 3
     },
     "#jerma": {
       "videos": 1,
       "avg_views": 0
     },
     "#jerma985": {
-      "videos": 2,
-      "avg_views": 0
-    },
-    "#nickeh30": {
       "videos": 2,
       "avg_views": 0
     },
@@ -234,10 +242,6 @@
     "#vei": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#caseoh": {
-      "videos": 20,
-      "avg_views": 1
     },
     "#speedgta6": {
       "videos": 7,
@@ -309,10 +313,6 @@
     },
     "#gtaiv": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "#gta6gameplay": {
-      "videos": 3,
       "avg_views": 0
     },
     "#karen": {
