@@ -1574,5 +1574,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-21T14:07:46+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50818158199"
+  },
+  "autopost_50853945811": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did CaseOh yell at Lucita? 💀” → https://youtube.com/shorts/LSJf8j8S4X4",
+    "finished_at": "2026-12-21T17:08:25+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50853945811"
   }
 }
