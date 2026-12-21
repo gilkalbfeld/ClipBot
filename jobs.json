@@ -1560,5 +1560,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-21T05:11:21+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50733088119"
+  },
+  "autopost_50763072609": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Fuslie yells at robots trying to regulate her 🤖” → https://youtube.com/shorts/vihALYElNlo",
+    "finished_at": "2026-12-21T08:47:14+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50763072609"
   }
 }
