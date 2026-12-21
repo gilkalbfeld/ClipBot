@@ -1567,5 +1567,12 @@
     "message": "Posted “Fuslie yells at robots trying to regulate her 🤖” → https://youtube.com/shorts/vihALYElNlo",
     "finished_at": "2026-12-21T08:47:14+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50763072609"
+  },
+  "autopost_50818158199": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-21T14:07:46+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/50818158199"
   }
 }
