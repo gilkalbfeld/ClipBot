@@ -1630,5 +1630,12 @@
     "message": "Posted “Nick Eh 30 tried to indicate and crashed his car 💀” → https://youtube.com/shorts/AbS6K5RtpJ0",
     "finished_at": "2026-12-22T12:37:20+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51058994837"
+  },
+  "autopost_51080603212": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-22T14:21:43+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51080603212"
   }
 }
