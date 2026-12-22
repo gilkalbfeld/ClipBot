@@ -5,25 +5,25 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 366,
-    "videos": 112,
+    "videos": 116,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
     "nickeh30": {
+      "videos": 3,
+      "avg_views": 0
+    },
+    "fuslie": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "jerma985": {
       "videos": 2,
       "avg_views": 0
     },
     "caseoh_": {
       "videos": 18,
       "avg_views": 1
-    },
-    "fuslie": {
-      "videos": 1,
-      "avg_views": 0
-    },
-    "jerma985": {
-      "videos": 1,
-      "avg_views": 0
     },
     "tminnzy": {
       "videos": 2,
@@ -156,40 +156,56 @@
   },
   "by_hashtag": {
     "#gaming": {
-      "videos": 109,
-      "avg_views": 1
+      "videos": 113,
+      "avg_views": 0
     },
     "#gta6": {
-      "videos": 112,
+      "videos": 116,
       "avg_views": 3
     },
-    "#gta6funnymoments": {
-      "videos": 109,
+    "#gta6funny": {
+      "videos": 17,
       "avg_views": 1
+    },
+    "#gta6funnymoments": {
+      "videos": 113,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 116,
+      "avg_views": 3
+    },
+    "#nickeh30": {
+      "videos": 4,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 116,
+      "avg_views": 3
+    },
+    "#brookeab": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#fuslie": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#funny": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#jerma985": {
+      "videos": 3,
+      "avg_views": 0
     },
     "#gta6gameplay": {
       "videos": 4,
       "avg_views": 0
     },
-    "#gtavi": {
-      "videos": 112,
-      "avg_views": 3
-    },
-    "#nickeh30": {
-      "videos": 3,
-      "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 112,
-      "avg_views": 3
-    },
     "#caseoh": {
       "videos": 21,
       "avg_views": 1
-    },
-    "#fuslie": {
-      "videos": 1,
-      "avg_views": 0
     },
     "#gtav": {
       "videos": 6,
@@ -198,14 +214,6 @@
     "#jerma": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#jerma985": {
-      "videos": 2,
-      "avg_views": 0
-    },
-    "#gta6funny": {
-      "videos": 15,
-      "avg_views": 1
     },
     "#t10nat": {
       "videos": 1,
@@ -458,5 +466,5 @@
       "avg_views": 29
     }
   },
-  "date": "2026-12-21"
+  "date": "2026-12-22"
 }
