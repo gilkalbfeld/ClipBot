@@ -1644,5 +1644,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-22T17:07:09+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51118091949"
+  },
+  "autopost_51157586499": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Elina gets arrested for driving under the influence” → https://youtube.com/shorts/mezRQvJaDxQ",
+    "finished_at": "2026-12-22T20:09:17+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51157586499"
   }
 }
