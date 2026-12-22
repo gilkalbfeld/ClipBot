@@ -4,8 +4,8 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 366,
-    "videos": 116,
+    "views": 371,
+    "videos": 117,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
@@ -155,33 +155,41 @@
     }
   },
   "by_hashtag": {
+    "#elina": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "#gaming": {
-      "videos": 113,
+      "videos": 114,
       "avg_views": 0
     },
     "#gta6": {
-      "videos": 116,
+      "videos": 117,
+      "avg_views": 3
+    },
+    "#gta6funnymoments": {
+      "videos": 114,
+      "avg_views": 0
+    },
+    "#gta6rp": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 117,
+      "avg_views": 3
+    },
+    "#shorts": {
+      "videos": 117,
       "avg_views": 3
     },
     "#gta6funny": {
       "videos": 17,
       "avg_views": 1
     },
-    "#gta6funnymoments": {
-      "videos": 113,
-      "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 116,
-      "avg_views": 3
-    },
     "#nickeh30": {
       "videos": 4,
       "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 116,
-      "avg_views": 3
     },
     "#brookeab": {
       "videos": 1,
