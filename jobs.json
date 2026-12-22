@@ -1658,5 +1658,12 @@
     "message": "Posted “Fuslie confronts the 24-7 pharmacist over fake meds 😂” → https://youtube.com/shorts/HP-pJ9CGvK4",
     "finished_at": "2026-12-22T20:23:44+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51160668733"
+  },
+  "autopost_51194069232": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “brookeab is begging for her money after a botched heist 💰” → https://youtube.com/shorts/6lvtuWR1Ypk",
+    "finished_at": "2026-12-22T23:09:32+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51194069232"
   }
 }
