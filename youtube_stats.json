@@ -5,10 +5,14 @@
     "published": "2024-11-04",
     "subscribers": 0,
     "views": 375,
-    "videos": 121,
+    "videos": 122,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "teawithmandy": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "adrianachechik_": {
       "videos": 1,
       "avg_views": 3
@@ -163,32 +167,36 @@
     }
   },
   "by_hashtag": {
+    "#gaming": {
+      "videos": 119,
+      "avg_views": 0
+    },
+    "#gta6": {
+      "videos": 122,
+      "avg_views": 3
+    },
+    "#gta6funnymoments": {
+      "videos": 119,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 122,
+      "avg_views": 3
+    },
+    "#shorts": {
+      "videos": 122,
+      "avg_views": 3
+    },
+    "#teawithmandy": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "#adrianachechik": {
       "videos": 1,
       "avg_views": 3
     },
     "#adrianachechik_": {
       "videos": 1,
-      "avg_views": 3
-    },
-    "#gaming": {
-      "videos": 118,
-      "avg_views": 0
-    },
-    "#gta6": {
-      "videos": 121,
-      "avg_views": 3
-    },
-    "#gta6funnymoments": {
-      "videos": 118,
-      "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 121,
-      "avg_views": 3
-    },
-    "#shorts": {
-      "videos": 121,
       "avg_views": 3
     },
     "#badgalshay": {
