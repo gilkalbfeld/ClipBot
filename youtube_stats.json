@@ -4,17 +4,25 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 371,
-    "videos": 117,
+    "views": 375,
+    "videos": 121,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
-    "nickeh30": {
-      "videos": 3,
+    "adrianachechik_": {
+      "videos": 1,
+      "avg_views": 3
+    },
+    "badgalshay": {
+      "videos": 1,
       "avg_views": 0
     },
     "fuslie": {
-      "videos": 2,
+      "videos": 3,
+      "avg_views": 0
+    },
+    "nickeh30": {
+      "videos": 3,
       "avg_views": 0
     },
     "jerma985": {
@@ -155,33 +163,65 @@
     }
   },
   "by_hashtag": {
-    "#elina": {
+    "#adrianachechik": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 3
+    },
+    "#adrianachechik_": {
+      "videos": 1,
+      "avg_views": 3
     },
     "#gaming": {
-      "videos": 114,
+      "videos": 118,
       "avg_views": 0
     },
     "#gta6": {
-      "videos": 117,
+      "videos": 121,
       "avg_views": 3
     },
     "#gta6funnymoments": {
-      "videos": 114,
+      "videos": 118,
+      "avg_views": 0
+    },
+    "#gtavi": {
+      "videos": 121,
+      "avg_views": 3
+    },
+    "#shorts": {
+      "videos": 121,
+      "avg_views": 3
+    },
+    "#badgalshay": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#gtav": {
+      "videos": 7,
+      "avg_views": 0
+    },
+    "#brookeab": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#gtarp": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#fuslie": {
+      "videos": 3,
+      "avg_views": 0
+    },
+    "#gtavrp": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#elina": {
+      "videos": 1,
       "avg_views": 0
     },
     "#gta6rp": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#gtavi": {
-      "videos": 117,
-      "avg_views": 3
-    },
-    "#shorts": {
-      "videos": 117,
-      "avg_views": 3
     },
     "#gta6funny": {
       "videos": 17,
@@ -189,14 +229,6 @@
     },
     "#nickeh30": {
       "videos": 4,
-      "avg_views": 0
-    },
-    "#brookeab": {
-      "videos": 1,
-      "avg_views": 0
-    },
-    "#fuslie": {
-      "videos": 2,
       "avg_views": 0
     },
     "#funny": {
@@ -214,10 +246,6 @@
     "#caseoh": {
       "videos": 21,
       "avg_views": 1
-    },
-    "#gtav": {
-      "videos": 6,
-      "avg_views": 0
     },
     "#jerma": {
       "videos": 1,
@@ -351,10 +379,6 @@
       "videos": 1,
       "avg_views": 0
     },
-    "#gtavrp": {
-      "videos": 1,
-      "avg_views": 0
-    },
     "#roflgator": {
       "videos": 2,
       "avg_views": 1
@@ -474,5 +498,5 @@
       "avg_views": 29
     }
   },
-  "date": "2026-12-22"
+  "date": "2026-12-23"
 }
