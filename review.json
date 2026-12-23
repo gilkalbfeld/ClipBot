@@ -191,5 +191,10 @@
     "status": "library",
     "reason": "Not YouTube-safe: Focuses on sexual content and visible genitalia, which violates the sexual content policy.",
     "at": "2026-12-21T23:46:50+00:00"
+  },
+  "bobbypoffgaming_20261221_131302": {
+    "status": "library",
+    "reason": "Not YouTube-safe: Contains in-game strip club nudity/sexual content as a prominent focus and mentions of genitalia.",
+    "at": "2026-12-23T02:10:53+00:00"
   }
 }
