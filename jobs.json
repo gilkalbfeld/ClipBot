@@ -1714,5 +1714,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-23T19:55:35+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51424237010"
+  },
+  "autopost_51459858679": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Nyanners watches two weird NPCs go wild on the street 💀” → https://youtube.com/shorts/Rv-yzk6EqCY",
+    "finished_at": "2026-12-23T23:07:10+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51459858679"
   }
 }
