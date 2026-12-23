@@ -1700,5 +1700,12 @@
     "message": "Posted “teawithmandy was reading chat and hit a train 💀” → https://youtube.com/shorts/-ig58xnUQj8",
     "finished_at": "2026-12-23T14:11:10+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51352232723"
+  },
+  "autopost_51390680439": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-23T17:21:07+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51390680439"
   }
 }
