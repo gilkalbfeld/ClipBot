@@ -1721,5 +1721,12 @@
     "message": "Posted “Nyanners watches two weird NPCs go wild on the street 💀” → https://youtube.com/shorts/Rv-yzk6EqCY",
     "finished_at": "2026-12-23T23:07:10+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51459858679"
+  },
+  "autopost_51470683337": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “kyootbot realizes there is gas on her 💀” → https://youtube.com/shorts/aFir2gY_X1c",
+    "finished_at": "2026-12-24T00:13:10+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51470683337"
   }
 }
