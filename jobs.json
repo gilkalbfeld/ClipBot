@@ -1763,5 +1763,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-24T17:10:09+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51631443158"
+  },
+  "autopost_51656945025": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did Nyanners say this is the best game ever? 🌱” → https://youtube.com/shorts/ABXDSxaKL_U",
+    "finished_at": "2026-12-24T19:57:10+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51656945025"
   }
 }
