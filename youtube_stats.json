@@ -4,30 +4,46 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 375,
-    "videos": 122,
+    "views": 376,
+    "videos": 127,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
-    "teawithmandy": {
+    "Joshimuz": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "BadGalShay": {
       "videos": 1,
       "avg_views": 0
     },
     "adrianachechik_": {
-      "videos": 1,
+      "videos": 2,
       "avg_views": 3
+    },
+    "kyootbot": {
+      "videos": 1,
+      "avg_views": 1
+    },
+    "nyanners": {
+      "videos": 1,
+      "avg_views": 1
+    },
+    "teawithmandy": {
+      "videos": 1,
+      "avg_views": 0
     },
     "badgalshay": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "fuslie": {
       "videos": 3,
-      "avg_views": 0
+      "avg_views": 1
     },
     "nickeh30": {
       "videos": 3,
-      "avg_views": 0
+      "avg_views": 1
     },
     "jerma985": {
       "videos": 2,
@@ -39,11 +55,11 @@
     },
     "tminnzy": {
       "videos": 2,
-      "avg_views": 0
+      "avg_views": 1
     },
     "muvaellaivy": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "ishowspeed": {
       "videos": 19,
@@ -55,11 +71,11 @@
     },
     "shylily": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "wayneradiotv": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "jynxzi": {
       "videos": 5,
@@ -167,44 +183,64 @@
     }
   },
   "by_hashtag": {
-    "#gaming": {
-      "videos": 119,
+    "#funny": {
+      "videos": 3,
       "avg_views": 0
     },
+    "#gaming": {
+      "videos": 124,
+      "avg_views": 1
+    },
     "#gta6": {
-      "videos": 122,
+      "videos": 127,
       "avg_views": 3
     },
     "#gta6funnymoments": {
-      "videos": 119,
-      "avg_views": 0
+      "videos": 124,
+      "avg_views": 1
     },
     "#gtavi": {
-      "videos": 122,
+      "videos": 127,
       "avg_views": 3
     },
-    "#shorts": {
-      "videos": 122,
-      "avg_views": 3
-    },
-    "#teawithmandy": {
+    "#joshimuz": {
       "videos": 1,
       "avg_views": 0
     },
-    "#adrianachechik": {
-      "videos": 1,
-      "avg_views": 3
-    },
-    "#adrianachechik_": {
-      "videos": 1,
+    "#shorts": {
+      "videos": 127,
       "avg_views": 3
     },
     "#badgalshay": {
-      "videos": 1,
+      "videos": 2,
       "avg_views": 0
     },
+    "#gta6rp": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#adrianachechik": {
+      "videos": 2,
+      "avg_views": 3
+    },
+    "#adrianachechik_": {
+      "videos": 2,
+      "avg_views": 3
+    },
     "#gtav": {
-      "videos": 7,
+      "videos": 8,
+      "avg_views": 0
+    },
+    "#kyootbot": {
+      "videos": 1,
+      "avg_views": 1
+    },
+    "#nyanners": {
+      "videos": 1,
+      "avg_views": 1
+    },
+    "#teawithmandy": {
+      "videos": 1,
       "avg_views": 0
     },
     "#brookeab": {
@@ -217,7 +253,7 @@
     },
     "#fuslie": {
       "videos": 3,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#gtavrp": {
       "videos": 2,
@@ -225,11 +261,7 @@
     },
     "#elina": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "#gta6rp": {
-      "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#gta6funny": {
       "videos": 17,
@@ -237,10 +269,6 @@
     },
     "#nickeh30": {
       "videos": 4,
-      "avg_views": 0
-    },
-    "#funny": {
-      "videos": 1,
       "avg_views": 0
     },
     "#jerma985": {
@@ -257,11 +285,11 @@
     },
     "#jerma": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#t10nat": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#tminnzy": {
       "videos": 4,
@@ -269,7 +297,7 @@
     },
     "#muvaellaivy": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#ishowspeed": {
       "videos": 14,
@@ -285,15 +313,15 @@
     },
     "#shylily": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#wayneradiotv": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#vei": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#speedgta6": {
       "videos": 7,
@@ -491,7 +519,7 @@
       "videos": 16,
       "max": 30,
       "avg_pct_watched": 34.0,
-      "avg_views": 1
+      "avg_views": 2
     },
     "30-40s": {
       "videos": 11,
@@ -506,5 +534,5 @@
       "avg_views": 29
     }
   },
-  "date": "2026-12-23"
+  "date": "2026-12-24"
 }
