@@ -1749,5 +1749,12 @@
     "message": "Posted “Did joshimuz actually frame-perfect hit the square button? 🎮” → https://youtube.com/shorts/QIZfSEzjYJg",
     "finished_at": "2026-12-24T08:45:40+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51548197974"
+  },
+  "autopost_51601003825": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-24T14:07:22+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51601003825"
   }
 }
