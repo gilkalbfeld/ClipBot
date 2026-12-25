@@ -4,8 +4,8 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 386,
-    "videos": 132,
+    "views": 392,
+    "videos": 133,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
@@ -15,11 +15,11 @@
     },
     "Elina": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "stormfall33": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "nyanners": {
       "videos": 2,
@@ -27,7 +27,7 @@
     },
     "Joshimuz": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "BadGalShay": {
       "videos": 1,
@@ -195,29 +195,41 @@
     }
   },
   "by_hashtag": {
-    "#ayofatnap": {
-      "videos": 1,
-      "avg_views": 0
+    "#adrianachechik": {
+      "videos": 3,
+      "avg_views": 1
+    },
+    "#adrianachechik_": {
+      "videos": 3,
+      "avg_views": 1
     },
     "#gaming": {
-      "videos": 129,
+      "videos": 130,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 132,
+      "videos": 133,
       "avg_views": 3
     },
+    "#gta6clips": {
+      "videos": 4,
+      "avg_views": 0
+    },
     "#gta6funnymoments": {
-      "videos": 129,
+      "videos": 130,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 132,
+      "videos": 133,
       "avg_views": 3
     },
     "#shorts": {
-      "videos": 132,
+      "videos": 133,
       "avg_views": 3
+    },
+    "#ayofatnap": {
+      "videos": 1,
+      "avg_views": 0
     },
     "#twitch": {
       "videos": 5,
@@ -233,7 +245,7 @@
     },
     "#grindset": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#gta6funny": {
       "videos": 18,
@@ -241,7 +253,7 @@
     },
     "#stormfall33": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#funny": {
       "videos": 4,
@@ -253,7 +265,7 @@
     },
     "#joshimuz": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#badgalshay": {
       "videos": 2,
@@ -262,14 +274,6 @@
     "#gta6rp": {
       "videos": 2,
       "avg_views": 0
-    },
-    "#adrianachechik": {
-      "videos": 2,
-      "avg_views": 2
-    },
-    "#adrianachechik_": {
-      "videos": 2,
-      "avg_views": 2
     },
     "#gtav": {
       "videos": 8,
@@ -434,10 +438,6 @@
     "#aryssa614": {
       "videos": 4,
       "avg_views": 2
-    },
-    "#gta6clips": {
-      "videos": 3,
-      "avg_views": 1
     },
     "#punkcafe": {
       "videos": 1,
