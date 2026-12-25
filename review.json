@@ -221,5 +221,10 @@
     "status": "library",
     "reason": "Not YouTube-safe: Focuses on an in-game sex scene with sexual dialogue, which is classified as NOT OK.",
     "at": "2026-12-24T19:57:05+00:00"
+  },
+  "krysttl_20261225_190728": {
+    "status": "library",
+    "reason": "Not YouTube-safe: contains in-game sexual dialogue and references as a focus",
+    "at": "2026-12-25T23:08:58+00:00"
   }
 }
