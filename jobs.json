@@ -1833,5 +1833,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-25T23:08:59+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51861962044"
+  },
+  "autopost_51867058808": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Zwebackhd yelling \"Take it back\" to Lulu is pure chaos 💀” → https://youtube.com/shorts/CY-HMmBY_r4",
+    "finished_at": "2026-12-25T23:55:02+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51867058808"
   }
 }
