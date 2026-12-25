@@ -1812,5 +1812,12 @@
     "message": "Posted “adrianachechik_ gets hyped in intense GTA 6 shootout 💀” → https://youtube.com/shorts/bKnPbpS5VOo",
     "finished_at": "2026-12-25T14:07:09+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51796977058"
+  },
+  "autopost_51819220151": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-25T17:07:54+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51819220151"
   }
 }
