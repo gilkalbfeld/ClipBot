@@ -1784,5 +1784,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-25T00:07:30+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51691244062"
+  },
+  "autopost_51706981205": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Elina wants to grind herself into a fine powder 💀” → https://youtube.com/shorts/g0G_QhFN980",
+    "finished_at": "2026-12-25T02:09:47+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/51706981205"
   }
 }
