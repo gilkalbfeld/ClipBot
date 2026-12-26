@@ -4,11 +4,23 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 392,
-    "videos": 133,
+    "views": 390,
+    "videos": 137,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "hanner": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "PaigeTheWitch": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "zwebackhd": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "ayofatnap": {
       "videos": 1,
       "avg_views": 0
@@ -71,7 +83,7 @@
     },
     "muvaellaivy": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "ishowspeed": {
       "videos": 19,
@@ -83,7 +95,7 @@
     },
     "shylily": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "wayneradiotv": {
       "videos": 1,
@@ -195,45 +207,65 @@
     }
   },
   "by_hashtag": {
-    "#adrianachechik": {
-      "videos": 3,
-      "avg_views": 1
-    },
-    "#adrianachechik_": {
-      "videos": 3,
-      "avg_views": 1
-    },
     "#gaming": {
-      "videos": 130,
+      "videos": 134,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 133,
+      "videos": 137,
       "avg_views": 3
+    },
+    "#gta6funnymoments": {
+      "videos": 134,
+      "avg_views": 1
+    },
+    "#gtavi": {
+      "videos": 137,
+      "avg_views": 3
+    },
+    "#hanner": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 137,
+      "avg_views": 3
+    },
+    "#twitch": {
+      "videos": 6,
+      "avg_views": 52
+    },
+    "#yourragegaming": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#paigethewitch": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#funny": {
+      "videos": 5,
+      "avg_views": 0
+    },
+    "#zwebackhd": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#adrianachechik": {
+      "videos": 3,
+      "avg_views": 2
+    },
+    "#adrianachechik_": {
+      "videos": 3,
+      "avg_views": 2
     },
     "#gta6clips": {
       "videos": 4,
       "avg_views": 0
     },
-    "#gta6funnymoments": {
-      "videos": 130,
-      "avg_views": 1
-    },
-    "#gtavi": {
-      "videos": 133,
-      "avg_views": 3
-    },
-    "#shorts": {
-      "videos": 133,
-      "avg_views": 3
-    },
     "#ayofatnap": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#twitch": {
-      "videos": 5,
-      "avg_views": 62
     },
     "#chloe__irl": {
       "videos": 1,
@@ -253,10 +285,6 @@
     },
     "#stormfall33": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "#funny": {
-      "videos": 4,
       "avg_views": 0
     },
     "#nyanners": {
@@ -293,7 +321,7 @@
     },
     "#gtarp": {
       "videos": 1,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#fuslie": {
       "videos": 3,
@@ -333,7 +361,7 @@
     },
     "#muvaellaivy": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#ishowspeed": {
       "videos": 14,
@@ -349,7 +377,7 @@
     },
     "#shylily": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#wayneradiotv": {
       "videos": 1,
@@ -357,7 +385,7 @@
     },
     "#vei": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 0
     },
     "#speedgta6": {
       "videos": 7,
@@ -538,29 +566,29 @@
   },
   "by_length": {
     "under_20s": {
-      "videos": 14,
+      "videos": 21,
       "max": 20,
-      "avg_pct_watched": 59.6,
+      "avg_pct_watched": 39.7,
       "avg_views": 1
     },
     "20-30s": {
-      "videos": 16,
+      "videos": 24,
       "max": 30,
-      "avg_pct_watched": 34.0,
-      "avg_views": 2
+      "avg_pct_watched": 27.3,
+      "avg_views": 1
     },
     "30-40s": {
-      "videos": 11,
+      "videos": 13,
       "max": 40,
-      "avg_pct_watched": 11.4,
-      "avg_views": 0
+      "avg_pct_watched": 10.8,
+      "avg_views": 1
     },
     "40s+": {
-      "videos": 11,
+      "videos": 16,
       "max": 999,
-      "avg_pct_watched": 16.6,
-      "avg_views": 29
+      "avg_pct_watched": 12.6,
+      "avg_views": 20
     }
   },
-  "date": "2026-12-25"
+  "date": "2026-12-26"
 }
