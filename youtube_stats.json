@@ -9,6 +9,10 @@
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "vswed": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "hanner": {
       "videos": 1,
       "avg_views": 0
@@ -207,29 +211,45 @@
     }
   },
   "by_hashtag": {
+    "#funny": {
+      "videos": 6,
+      "avg_views": 0
+    },
     "#gaming": {
-      "videos": 134,
+      "videos": 136,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 137,
+      "videos": 139,
       "avg_views": 3
     },
     "#gta6funnymoments": {
-      "videos": 134,
+      "videos": 136,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 137,
+      "videos": 139,
       "avg_views": 3
+    },
+    "#shorts": {
+      "videos": 139,
+      "avg_views": 3
+    },
+    "#vinesauce": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#gta6gameplay": {
+      "videos": 5,
+      "avg_views": 0
+    },
+    "#vswed": {
+      "videos": 1,
+      "avg_views": 0
     },
     "#hanner": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 137,
-      "avg_views": 3
     },
     "#twitch": {
       "videos": 6,
@@ -241,10 +261,6 @@
     },
     "#paigethewitch": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "#funny": {
-      "videos": 5,
       "avg_views": 0
     },
     "#zwebackhd": {
@@ -337,10 +353,6 @@
     },
     "#jerma985": {
       "videos": 3,
-      "avg_views": 0
-    },
-    "#gta6gameplay": {
-      "videos": 4,
       "avg_views": 0
     },
     "#caseoh": {
