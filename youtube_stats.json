@@ -4,11 +4,15 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 398,
-    "videos": 142,
+    "views": 403,
+    "videos": 144,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "vinesauce": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "nickeh30": {
       "videos": 4,
       "avg_views": 0
@@ -19,7 +23,7 @@
     },
     "vswed": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 0
     },
     "hanner": {
       "videos": 1,
@@ -216,20 +220,36 @@
   },
   "by_hashtag": {
     "#gaming": {
-      "videos": 139,
+      "videos": 141,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 142,
+      "videos": 144,
       "avg_views": 3
     },
     "#gta6funnymoments": {
-      "videos": 139,
+      "videos": 141,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 142,
+      "videos": 144,
       "avg_views": 3
+    },
+    "#muvaellaivy": {
+      "videos": 2,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 144,
+      "avg_views": 3
+    },
+    "#twitch": {
+      "videos": 7,
+      "avg_views": 44
+    },
+    "#vinesauce": {
+      "videos": 2,
+      "avg_views": 0
     },
     "#lucia": {
       "videos": 1,
@@ -238,10 +258,6 @@
     "#nickeh30": {
       "videos": 5,
       "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 142,
-      "avg_views": 3
     },
     "#donniessleep": {
       "videos": 1,
@@ -263,25 +279,17 @@
       "videos": 6,
       "avg_views": 0
     },
-    "#vinesauce": {
-      "videos": 1,
-      "avg_views": 1
-    },
     "#gta6gameplay": {
       "videos": 5,
-      "avg_views": 1
+      "avg_views": 0
     },
     "#vswed": {
       "videos": 1,
-      "avg_views": 2
+      "avg_views": 0
     },
     "#hanner": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#twitch": {
-      "videos": 6,
-      "avg_views": 52
     },
     "#yourragegaming": {
       "videos": 1,
@@ -394,10 +402,6 @@
     "#tminnzy": {
       "videos": 4,
       "avg_views": 0
-    },
-    "#muvaellaivy": {
-      "videos": 1,
-      "avg_views": 1
     },
     "#ishowspeed": {
       "videos": 14,
