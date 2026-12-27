@@ -1917,5 +1917,12 @@
     "message": "Posted “Donnie is sleeping forever according to harmless 🎅” → https://youtube.com/shorts/Wm9Q3XrC05w",
     "finished_at": "2026-12-27T05:07:55+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52060643233"
+  },
+  "autopost_52083060731": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did Lucia start fighting the homies? 💀” → https://youtube.com/shorts/yv3YziMmoJY",
+    "finished_at": "2026-12-27T08:44:14+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52083060731"
   }
 }
