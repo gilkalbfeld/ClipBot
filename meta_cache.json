@@ -16147,5 +16147,34 @@
     "caption_words": 2,
     "source_url": "https://www.twitch.tv/edybot/clip/LachrymoseDeterminedSandstormPhilosoraptor-ti4iboQtXpMD3ho9",
     "platform": "twitch"
+  },
+  "954225996": {
+    "youtube_title": "Vinesauce sees Jerma's custom Jason and Lucia 🌴",
+    "youtube_description": "Vinesauce sees Jerma's custom Jason and Lucia 🌴\n\n🎮 Clip from twitch.tv/vinesauce — go show them love!\nOriginal: https://www.twitch.tv/vinesauce/clip/WonderfulBoldApePunchTrees-CFTlmDpCiXHrncZy\n\nFollow ViceClips for the best GTA 6 clips every day 🌴\n\n#gta6 #gtavi #shorts #vinesauce #jerma #gta6funnymoments #gaming",
+    "youtube_tags": [
+      "gta 6",
+      "gta vi",
+      "gta 6 funny moments",
+      "vinesauce",
+      "vinesauce gta 6",
+      "twitch clips"
+    ],
+    "ai_score": 6.0,
+    "ai_reason": "Vinny reacts to custom Jerma Jason and Lucia models.",
+    "ai_summary": "Streamer Vinesauce reacts to seeing custom Jerma models for Jason and Lucia in GTA 6, joking about Jason working as a pool man.",
+    "ai_tags": [
+      "vinesauce",
+      "gta 6",
+      "jerma",
+      "funny",
+      "twitch",
+      "jason and lucia"
+    ],
+    "hook": "JERMA IN GTA 6",
+    "streamer": "vinesauce",
+    "layout": "blur",
+    "caption_words": 3,
+    "source_url": "https://www.twitch.tv/vinesauce/clip/WonderfulBoldApePunchTrees-CFTlmDpCiXHrncZy",
+    "platform": "twitch"
   }
 }
