@@ -4,14 +4,22 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 390,
-    "videos": 137,
+    "views": 398,
+    "videos": 142,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
-    "vswed": {
+    "nickeh30": {
+      "videos": 4,
+      "avg_views": 0
+    },
+    "Harmless": {
       "videos": 1,
       "avg_views": 0
+    },
+    "vswed": {
+      "videos": 1,
+      "avg_views": 2
     },
     "hanner": {
       "videos": 1,
@@ -31,7 +39,7 @@
     },
     "Elina": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "stormfall33": {
       "videos": 1,
@@ -51,7 +59,7 @@
     },
     "adrianachechik_": {
       "videos": 2,
-      "avg_views": 2
+      "avg_views": 6
     },
     "kyootbot": {
       "videos": 1,
@@ -66,10 +74,6 @@
       "avg_views": 0
     },
     "fuslie": {
-      "videos": 3,
-      "avg_views": 0
-    },
-    "nickeh30": {
       "videos": 3,
       "avg_views": 0
     },
@@ -211,41 +215,65 @@
     }
   },
   "by_hashtag": {
+    "#gaming": {
+      "videos": 139,
+      "avg_views": 1
+    },
+    "#gta6": {
+      "videos": 142,
+      "avg_views": 3
+    },
+    "#gta6funnymoments": {
+      "videos": 139,
+      "avg_views": 1
+    },
+    "#gtavi": {
+      "videos": 142,
+      "avg_views": 3
+    },
+    "#lucia": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#nickeh30": {
+      "videos": 5,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 142,
+      "avg_views": 3
+    },
+    "#donniessleep": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#harmless": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#aryssa614": {
+      "videos": 5,
+      "avg_views": 2
+    },
+    "#gta6jigglephysics": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "#funny": {
       "videos": 6,
       "avg_views": 0
     },
-    "#gaming": {
-      "videos": 136,
-      "avg_views": 1
-    },
-    "#gta6": {
-      "videos": 139,
-      "avg_views": 3
-    },
-    "#gta6funnymoments": {
-      "videos": 136,
-      "avg_views": 1
-    },
-    "#gtavi": {
-      "videos": 139,
-      "avg_views": 3
-    },
-    "#shorts": {
-      "videos": 139,
-      "avg_views": 3
-    },
     "#vinesauce": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#gta6gameplay": {
       "videos": 5,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#vswed": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 2
     },
     "#hanner": {
       "videos": 1,
@@ -269,11 +297,11 @@
     },
     "#adrianachechik": {
       "videos": 3,
-      "avg_views": 2
+      "avg_views": 4
     },
     "#adrianachechik_": {
       "videos": 3,
-      "avg_views": 2
+      "avg_views": 4
     },
     "#gta6clips": {
       "videos": 4,
@@ -293,7 +321,7 @@
     },
     "#grindset": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#gta6funny": {
       "videos": 18,
@@ -337,7 +365,7 @@
     },
     "#gtarp": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#fuslie": {
       "videos": 3,
@@ -345,10 +373,6 @@
     },
     "#gtavrp": {
       "videos": 2,
-      "avg_views": 0
-    },
-    "#nickeh30": {
-      "videos": 4,
       "avg_views": 0
     },
     "#jerma985": {
@@ -397,7 +421,7 @@
     },
     "#vei": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 2
     },
     "#speedgta6": {
       "videos": 7,
@@ -474,10 +498,6 @@
     "#karen": {
       "videos": 1,
       "avg_views": 0
-    },
-    "#aryssa614": {
-      "videos": 4,
-      "avg_views": 2
     },
     "#punkcafe": {
       "videos": 1,
@@ -578,21 +598,21 @@
   },
   "by_length": {
     "under_20s": {
-      "videos": 21,
+      "videos": 24,
       "max": 20,
-      "avg_pct_watched": 39.7,
+      "avg_pct_watched": 36.6,
       "avg_views": 1
     },
     "20-30s": {
-      "videos": 24,
+      "videos": 25,
       "max": 30,
-      "avg_pct_watched": 27.3,
+      "avg_pct_watched": 26.5,
       "avg_views": 1
     },
     "30-40s": {
-      "videos": 13,
+      "videos": 14,
       "max": 40,
-      "avg_pct_watched": 10.8,
+      "avg_pct_watched": 13.1,
       "avg_views": 1
     },
     "40s+": {
@@ -602,5 +622,5 @@
       "avg_views": 20
     }
   },
-  "date": "2026-12-26"
+  "date": "2026-12-27"
 }
