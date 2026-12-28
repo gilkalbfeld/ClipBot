@@ -1980,5 +1980,12 @@
     "message": "Posted “ExtraEmily reacts to Matias cutscene 😳” → https://youtube.com/shorts/lVVE21veeWw",
     "finished_at": "2026-12-28T05:07:57+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52229015275"
+  },
+  "autopost_52268307711": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “muvaellaivy called Jason an absolute donkey 💀” → https://youtube.com/shorts/stdWnFNIZ8w",
+    "finished_at": "2026-12-28T09:42:21+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52268307711"
   }
 }

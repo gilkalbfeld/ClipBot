@@ -236,5 +236,10 @@
     "status": "library",
     "reason": "Not YouTube-safe: Focuses on in-game strip club private dance and sexual dialogue",
     "at": "2026-12-27T18:51:12+00:00"
+  },
+  "edybot_20261227_200024": {
+    "status": "library",
+    "reason": "Not YouTube-safe: Harassment and threats of violence directed at a real person (chat member)",
+    "at": "2026-12-28T09:42:14+00:00"
   }
 }
