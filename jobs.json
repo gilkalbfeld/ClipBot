@@ -2001,5 +2001,12 @@
     "message": "Posted “Dizzykitten yells \"I want my lawyer!\" ⚖️” → https://youtube.com/shorts/3xiuP4rTFfE",
     "finished_at": "2026-12-28T17:07:08+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52343555816"
+  },
+  "autopost_52375230624": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Why did lunity yell at a shark during treasure hunting? 🦈” → https://youtube.com/shorts/oMxCpRkGlYM",
+    "finished_at": "2026-12-28T20:06:51+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52375230624"
   }
 }
