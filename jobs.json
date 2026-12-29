@@ -2057,5 +2057,12 @@
     "message": "Posted “Burn tries to fix the pipes in Vice City 🔧” → https://youtube.com/shorts/pf1_w3IF22o",
     "finished_at": "2026-12-29T17:08:59+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52571138643"
+  },
+  "autopost_52603489160": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “rprx shouting '4人やってる' during intense shootout 💀” → https://youtube.com/shorts/NhVnUshyXes",
+    "finished_at": "2026-12-29T20:08:58+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52603489160"
   }
 }
