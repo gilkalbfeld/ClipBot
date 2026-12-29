@@ -2050,5 +2050,12 @@
     "message": "Posted “Why is Speed trying to swim away from Little Tom? 🏊‍♂️” → https://youtube.com/shorts/ViJRsrG6HIk",
     "finished_at": "2026-12-29T14:08:53+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52537595169"
+  },
+  "autopost_52571138643": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Burn tries to fix the pipes in Vice City 🔧” → https://youtube.com/shorts/pf1_w3IF22o",
+    "finished_at": "2026-12-29T17:08:59+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52571138643"
   }
 }
