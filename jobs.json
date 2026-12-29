@@ -2036,5 +2036,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-29T05:11:32+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52454154216"
+  },
+  "autopost_52490726865": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “ohnePixel says 'this is why they call me a gamer' 🎮” → https://youtube.com/shorts/WXSoztdbYys",
+    "finished_at": "2026-12-29T09:26:12+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52490726865"
   }
 }
