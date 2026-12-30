@@ -4,11 +4,19 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 427,
-    "videos": 158,
+    "views": 432,
+    "videos": 160,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "vanillamace": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "nolzwanted": {
+      "videos": 1,
+      "avg_views": 0
+    },
     "snapscube": {
       "videos": 1,
       "avg_views": 0
@@ -87,7 +95,7 @@
     },
     "stormfall33": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "nyanners": {
       "videos": 2,
@@ -103,7 +111,7 @@
     },
     "adrianachechik_": {
       "videos": 2,
-      "avg_views": 11
+      "avg_views": 15
     },
     "kyootbot": {
       "videos": 1,
@@ -247,25 +255,41 @@
     }
   },
   "by_hashtag": {
+    "#funny": {
+      "videos": 7,
+      "avg_views": 0
+    },
     "#gaming": {
-      "videos": 155,
+      "videos": 157,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 158,
+      "videos": 160,
       "avg_views": 3
     },
     "#gta6funnymoments": {
-      "videos": 155,
+      "videos": 157,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 158,
+      "videos": 160,
       "avg_views": 3
     },
     "#shorts": {
-      "videos": 158,
+      "videos": 160,
       "avg_views": 3
+    },
+    "#vanillamace": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#kevinhart": {
+      "videos": 1,
+      "avg_views": 0
+    },
+    "#nolzwanted": {
+      "videos": 1,
+      "avg_views": 0
     },
     "#snapscube": {
       "videos": 1,
@@ -387,10 +411,6 @@
       "videos": 1,
       "avg_views": 0
     },
-    "#funny": {
-      "videos": 6,
-      "avg_views": 0
-    },
     "#gta6gameplay": {
       "videos": 5,
       "avg_views": 1
@@ -417,11 +437,11 @@
     },
     "#adrianachechik": {
       "videos": 3,
-      "avg_views": 7
+      "avg_views": 10
     },
     "#adrianachechik_": {
       "videos": 3,
-      "avg_views": 7
+      "avg_views": 10
     },
     "#ayofatnap": {
       "videos": 1,
@@ -441,7 +461,7 @@
     },
     "#stormfall33": {
       "videos": 1,
-      "avg_views": 0
+      "avg_views": 1
     },
     "#nyanners": {
       "videos": 2,
@@ -690,10 +710,10 @@
       "avg_views": 2
     },
     "30-40s": {
-      "videos": 12,
+      "videos": 13,
       "max": 40,
-      "avg_pct_watched": 12.5,
-      "avg_views": 1
+      "avg_pct_watched": 19.8,
+      "avg_views": 2
     },
     "40s+": {
       "videos": 12,
