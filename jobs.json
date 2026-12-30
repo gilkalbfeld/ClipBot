@@ -2085,5 +2085,12 @@
     "message": "Posted “Jason what are you driving with teawithmandy 💀” → https://youtube.com/shorts/nkHN1rEWQSQ",
     "finished_at": "2026-12-30T02:09:54+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52660318338"
+  },
+  "autopost_52671125672": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-30T03:29:03+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52671125672"
   }
 }
