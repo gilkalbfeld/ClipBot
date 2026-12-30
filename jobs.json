@@ -2099,5 +2099,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-30T05:09:56+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52684354405"
+  },
+  "autopost_52752650401": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Snapscube screams as the Terminator appears out of nowhere 💀” → https://youtube.com/shorts/MWFeG66skuc",
+    "finished_at": "2026-12-30T12:45:50+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52752650401"
   }
 }
