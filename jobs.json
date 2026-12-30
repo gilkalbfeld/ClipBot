@@ -2113,5 +2113,12 @@
     "message": "Posted “Nolzwanted met Kevin Hart and Captain America in GTA 6 💀” → https://youtube.com/shorts/9Jns708OYq4",
     "finished_at": "2026-12-30T14:28:31+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52769889748"
+  },
+  "autopost_52798818624": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-30T17:08:26+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52798818624"
   }
 }
