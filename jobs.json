@@ -2120,5 +2120,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-30T17:08:26+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52798818624"
+  },
+  "autopost_52830301800": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “vanillamace ate the wind and ejected a lady 🌬️” → https://youtube.com/shorts/bQFjhNOfufE",
+    "finished_at": "2026-12-30T20:09:42+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52830301800"
   }
 }
