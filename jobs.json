@@ -2162,5 +2162,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-31T05:20:55+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52907666677"
+  },
+  "autopost_52968969439": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “Kyr_sp33dy spots a dolphin and loses it 🐬” → https://youtube.com/shorts/OPPK1JIwWpE",
+    "finished_at": "2026-12-31T13:01:10+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52968969439"
   }
 }
