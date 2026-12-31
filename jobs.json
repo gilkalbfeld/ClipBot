@@ -2148,5 +2148,12 @@
     "message": "Posted “Can nolzwanted actually kick this bus over the ramp? 🚌” → https://youtube.com/shorts/-V5_S6mCbvg",
     "finished_at": "2026-12-31T02:11:07+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52884076623"
+  },
+  "autopost_52895347153": {
+    "kind": "post",
+    "status": "done",
+    "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
+    "finished_at": "2026-12-31T03:39:58+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/52895347153"
   }
 }
