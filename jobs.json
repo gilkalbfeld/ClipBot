@@ -2183,5 +2183,12 @@
     "message": "No YouTube-safe clips ready to post — approve some or run Find clips",
     "finished_at": "2026-12-31T17:11:06+00:00",
     "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/53005769846"
+  },
+  "autopost_53030511308": {
+    "kind": "post",
+    "status": "done",
+    "message": "Posted “muvaellaivy throws a cigarette after missing a slap 💀” → https://youtube.com/shorts/ZXvscVLUjmU",
+    "finished_at": "2026-12-31T20:13:02+00:00",
+    "run_url": "https://github.com/gilkalbfeld/ClipBot/actions/runs/53030511308"
   }
 }
