@@ -4,11 +4,15 @@
     "title": "ViceClips",
     "published": "2024-11-04",
     "subscribers": 0,
-    "views": 446,
-    "videos": 166,
+    "views": 450,
+    "videos": 167,
     "uploads": "UUhj5nhgpFx9zMNc6R96ELHg"
   },
   "by_streamer": {
+    "nolzwanted": {
+      "videos": 3,
+      "avg_views": 0
+    },
     "muvaellaivy": {
       "videos": 3,
       "avg_views": 0
@@ -19,10 +23,6 @@
     },
     "kyr_sp33dy": {
       "videos": 1,
-      "avg_views": 0
-    },
-    "nolzwanted": {
-      "videos": 2,
       "avg_views": 0
     },
     "vanillamace": {
@@ -260,32 +260,36 @@
   },
   "by_hashtag": {
     "#gaming": {
-      "videos": 163,
+      "videos": 164,
       "avg_views": 1
     },
     "#gta6": {
-      "videos": 166,
+      "videos": 167,
       "avg_views": 3
     },
     "#gta6funny": {
-      "videos": 21,
+      "videos": 22,
       "avg_views": 1
     },
     "#gta6funnymoments": {
-      "videos": 163,
+      "videos": 164,
       "avg_views": 1
     },
     "#gtavi": {
-      "videos": 166,
+      "videos": 167,
+      "avg_views": 3
+    },
+    "#nolzwanted": {
+      "videos": 3,
+      "avg_views": 0
+    },
+    "#shorts": {
+      "videos": 167,
       "avg_views": 3
     },
     "#muvaellaivy": {
       "videos": 5,
       "avg_views": 0
-    },
-    "#shorts": {
-      "videos": 166,
-      "avg_views": 3
     },
     "#ishowspeed": {
       "videos": 16,
@@ -301,10 +305,6 @@
     },
     "#gtav": {
       "videos": 10,
-      "avg_views": 0
-    },
-    "#nolzwanted": {
-      "videos": 2,
       "avg_views": 0
     },
     "#terroriser": {
@@ -730,5 +730,5 @@
       "avg_views": 27
     }
   },
-  "date": "2026-12-31"
+  "date": "2027-01-01"
 }
